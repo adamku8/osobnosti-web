@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:45",
+ "aktualizovano": "12:48",
  "stav": "zive",
- "ted": "Rozprava pokračuje, vrací se k vizi Javorového.",
+ "ted": "Zastupitelé se ptají na složení komisí a na osadní výbory.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -169,6 +169,12 @@
    "typ": "info",
    "nadpis": "Vize Javorového už u zastupitelů byla",
    "text": "K dotazu, kde je vize Javorového, zaznělo, že ji Radimu Turkovi ukazovali v kanceláři náměstkyně Staszkové a že ji dřív dostali e-mailem všichni tehdejší zastupitelé."
+  },
+  {
+   "cas": "12:45",
+   "typ": "info",
+   "nadpis": "Komise a osadní výbory",
+   "text": "Z řad zastupitelů přišel dotaz, kdy budou doplněné komise rady, které zatím mají jen předsedy. Podle odpovědi je složení připravené a rada ho chce schválit 21. prosince. Osadní výbory jsou dnes na programu jako bod 24. Zastupitelstvo má jmenovat první členy a ti do konce února navrhnou další."
   }
  ]
 }
