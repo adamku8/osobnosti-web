@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:26",
+ "aktualizovano": "15:29",
  "stav": "zive",
- "ted": "Rozprava o dotaci pro hokejovou mládež se blíží k hlasování.",
+ "ted": "Dotace pro hokejovou mládež je schválená. Na řadě je dotace pro FK Třinec.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -619,6 +619,13 @@
    "typ": "info",
    "nadpis": "Turek se ptá na rozpis dotace",
    "text": "Radim Turek, Nezávislí (SPD, PRO), procházel jednotlivé položky dotace, tedy ubytování, výstroj a pronájmy, a chtěl vědět, kolik z nich se opravdu dostane k dětem do 14 let. Zástupce klubu nabídl, že se s ním sejde a čísla s ním projde."
+  },
+  {
+   "cas": "15:27",
+   "typ": "hlasovani",
+   "nadpis": "14,5 milionu pro hokejovou mládež schváleno",
+   "text": "Zastupitelstvo schválilo dotaci 14,5 milionu korun pro mládež HC Oceláři Třinec na rok 2027, o 1,5 milionu víc než letos. Zástupce klubu poděkoval a pozval zastupitele na otevřenou diskuzi o hokeji.",
+   "vysledek": "22 pro, 0 proti."
   }
  ]
 }
