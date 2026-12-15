@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:31",
+ "aktualizovano": "15:34",
  "stav": "zive",
- "ted": "Zastupitelé hlasují o dotaci pro FK Třinec.",
+ "ted": "Na řadě je příspěvek na atletický mítink Beskydská laťka.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -632,6 +632,26 @@
    "typ": "bod",
    "nadpis": "Dotace pro FK Třinec",
    "text": "Zastupitelé projednávají dotaci 8,5 milionu korun pro fotbalový klub na rok 2027. Milan Klepacz, Nezávislí (SPD, PRO), upozornil, že zhruba 5 milionů z ní jde na mzdy, a proto by se měla vyplácet po měsících. Podle radního Přemysla Zbončáka (Volte Třinec) se o tom dá jednat pro příští období. Zástupce klubu se ze zasedání omluvil."
+  },
+  {
+   "cas": "15:31",
+   "typ": "hlasovani",
+   "nadpis": "8,5 milionu pro FK Třinec schváleno",
+   "text": "Zastupitelstvo schválilo dotaci 8,5 milionu korun pro FK Třinec na rok 2027.",
+   "vysledek": "23 pro."
+  },
+  {
+   "cas": "15:33",
+   "typ": "hlasovani",
+   "nadpis": "2,75 milionu pro TJ Třinecké železárny",
+   "text": "Zastupitelstvo schválilo dotaci 2,75 milionu korun na celoroční sportovní činnost v roce 2027. Je to asi čtvrtina rozpočtu oddílu, zbytek tvoří vlastní příjmy, členské příspěvky a sponzoři.",
+   "vysledek": "23 pro, 0 proti, 1 se zdržel."
+  },
+  {
+   "cas": "15:33",
+   "typ": "bod",
+   "nadpis": "Beskydská laťka",
+   "text": "Zastupitelé projednávají příspěvek pro TJ Třinecké železárny na tradiční mezinárodní výškařský mítink Beskydská laťka."
   }
  ]
 }
