@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:48",
+ "aktualizovano": "12:50",
  "stav": "zive",
- "ted": "Zastupitelé se ptají na složení komisí a na osadní výbory.",
+ "ted": "Rozprava se dostala k dotacím na sport mládeže.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -174,7 +174,13 @@
    "cas": "12:45",
    "typ": "info",
    "nadpis": "Komise a osadní výbory",
-   "text": "Z řad zastupitelů přišel dotaz, kdy budou doplněné komise rady, které zatím mají jen předsedy. Podle odpovědi je složení připravené a rada ho chce schválit 21. prosince. Osadní výbory jsou dnes na programu jako bod 24. Zastupitelstvo má jmenovat první členy a ti do konce února navrhnou další."
+   "text": "Z řad zastupitelů přišel dotaz, kdy budou doplněné komise rady, které zatím mají jen předsedy. Podle odpovědi je složení připravené a rada ho chce schválit 21. prosince. Osadní výbory jsou dnes na programu jako bod 24. Zastupitelstvo má jmenovat první členy a ti do konce února navrhnou další. Výstupy z jednání osadních výborů by do budoucna mohly být součástí materiálů pro zastupitele."
+  },
+  {
+   "cas": "12:49",
+   "typ": "info",
+   "nadpis": "Z jakých obcí jsou mladí hokejisté",
+   "text": "Radim Turek, Nezávislí (SPD, PRO), se ptal, jestli rada při projednání dotace pro mládež HC Oceláři Třinec měla k dispozici podrobné složení dětí podle obcí, odkud pocházejí. Podpora sportu mládeže má podle něj velký význam, i proto chtěl tyto body projednat dřív než rozpočet."
   }
  ]
 }
