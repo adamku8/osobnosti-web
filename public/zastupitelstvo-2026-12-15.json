@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:11",
+ "aktualizovano": "14:13",
  "stav": "zive",
- "ted": "Úřad vysvětluje, proč rostou výdaje na údržbu silnic a chodníků.",
+ "ted": "Rozprava o rozpočtu na rok 2027 pokračuje odpověďmi úřadu.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -413,6 +413,18 @@
    "typ": "info",
    "nadpis": "Zimní údržba: za listopad 4,1 milionu",
    "text": "Jen za letošní listopad stála zimní údržba město zhruba 4,1 milionu korun. Podle úřadu je víc ledovek i sněhu a soli se už vysypalo tolik, jako dřív za celou zimu. Položka v rozpočtu zahrnuje i běžnou údržbu silnic, chodníků, mostů a lávek."
+  },
+  {
+   "cas": "14:11",
+   "typ": "info",
+   "nadpis": "Na silnice pořád méně než v roce 2025",
+   "text": "Ani s navýšením nebude podle úřadu na silnicích tolik peněz jako v roce 2025. Komunikace přitom chátrají a u některých už nestačí opravovat výtluky, potřebují souvislou opravu. Pořadí oprav se určí po zimě, kdy město objede komise dopravy."
+  },
+  {
+   "cas": "14:12",
+   "typ": "info",
+   "nadpis": "Výnosy z parkování úřad dodá",
+   "text": "Kolik město získá z parkomatů a parkovacího domu Sosna, úřad na místě nevěděl. Údaje za poslední rok slíbil připravit."
   }
  ]
 }
