@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:39",
+ "aktualizovano": "15:42",
  "stav": "zive",
- "ted": "Zastupitelé projednávají výměnu pozemků pod silnicemi se státem.",
+ "ted": "Na řadě jsou nová pravidla pro odměny zastupitelů.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -678,6 +678,19 @@
    "typ": "bod",
    "nadpis": "Pozemky pod silnicemi",
    "text": "Město a Ředitelství silnic a dálnic si chtějí narovnat vlastnictví pozemků pod silnicemi v Neborech, Oldřichovicích a Lyžbicích. Stát dostane pozemky pod svou silnicí první třídy, město ty, které leží pod místními komunikacemi."
+  },
+  {
+   "cas": "15:39",
+   "typ": "hlasovani",
+   "nadpis": "Výměna pozemků schválena",
+   "text": "Zastupitelstvo schválilo narovnání vlastnictví pozemků pod silnicemi v Neborech, Oldřichovicích a Lyžbicích.",
+   "vysledek": "24 pro, 0 proti, 0 se zdrželo. Pro byly všechny strany."
+  },
+  {
+   "cas": "15:40",
+   "typ": "bod",
+   "nadpis": "Odměny zastupitelů",
+   "text": "Primátor Marian Plucnar (Volte Třinec) představil nová pravidla odměňování. Odměny se mají řídit tabulkami ministerstva vnitra, takže se pravidla nebudou muset každý rok měnit. Na odměny členů rady půjde podle něj o 7 % méně. Dva odstavce z návrhu den před zasedáním vypadly, protože jejich schválení nebylo po jednání s ministerstvem doporučeno."
   }
  ]
 }
