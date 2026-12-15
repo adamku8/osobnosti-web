@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:37",
+ "aktualizovano": "15:39",
  "stav": "zive",
- "ted": "Na řadě je žádost třinecké nemocnice o peníze na sociální lůžka.",
+ "ted": "Zastupitelé projednávají výměnu pozemků pod silnicemi se státem.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -665,6 +665,19 @@
    "typ": "bod",
    "nadpis": "Nemocnice žádá o peníze na sociální lůžka",
    "text": "Nemocnice v Třinci, kterou zřizuje kraj, žádá město o 400 tisíc korun na provoz sociálních lůžek v roce 2026. Město jí na ně letos už dalo 500 tisíc v březnu a dalších 100 tisíc v září."
+  },
+  {
+   "cas": "15:37",
+   "typ": "hlasovani",
+   "nadpis": "Nemocnice další peníze nedostane",
+   "text": "Zastupitelstvo nemocnici dalších 400 tisíc korun na sociální lůžka nepřidá. Letos jí dalo už 600 tisíc, kraj jako zřizovatel 250 tisíc. Město nemocnici doporučuje, ať se obrátí na kraj nebo na ministerstvo práce a sociálních věcí. K bodu nikdo nediskutoval.",
+   "vysledek": "22 pro nenavýšení, 0 proti, 1 se zdržel, 1 nehlasoval."
+  },
+  {
+   "cas": "15:37",
+   "typ": "bod",
+   "nadpis": "Pozemky pod silnicemi",
+   "text": "Město a Ředitelství silnic a dálnic si chtějí narovnat vlastnictví pozemků pod silnicemi v Neborech, Oldřichovicích a Lyžbicích. Stát dostane pozemky pod svou silnicí první třídy, město ty, které leží pod místními komunikacemi."
   }
  ]
 }
