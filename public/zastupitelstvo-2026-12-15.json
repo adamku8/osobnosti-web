@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:10",
+ "aktualizovano": "12:13",
  "stav": "zive",
- "ted": "Jednání je přerušené. Radim Turek (Nezávislí, SPD, PRO) píše protinávrh k prvnímu bodu programu.",
+ "ted": "Pauza skončila. Zastupitelé hlasují o programu zasedání.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -14,6 +14,12 @@
    "typ": "info",
    "nadpis": "Přestávka kvůli protinávrhu",
    "text": "Byla vyhlášena pauza. Radim Turek (Nezávislí, SPD, PRO) během ní píše protinávrh k prvnímu bodu programu."
+  },
+  {
+   "cas": "12:11",
+   "typ": "hlasovani",
+   "nadpis": "Návrh na změnu programu",
+   "text": "Radim Turek (Nezávislí, SPD, PRO) navrhl projednat body 15, 16 a 17 ještě před rozpočtem, který je v programu jako bod 10. Zastupitelé hlasovali nejdřív o tomto návrhu, potom o programu v původně rozeslané podobě. Výsledky doplníme."
   }
  ]
 }
