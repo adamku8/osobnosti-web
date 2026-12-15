@@ -1,5 +1,5 @@
 {
- "aktualizovano": "15:24",
+ "aktualizovano": "15:26",
  "stav": "zive",
  "ted": "Rozprava o dotaci pro hokejovou mládež se blíží k hlasování.",
  "zaznam": [
@@ -612,7 +612,13 @@
    "cas": "15:21",
    "typ": "info",
    "nadpis": "Dosáhnou na hokej všechny děti?",
-   "text": "Z řad zastupitelů zaznělo, že hokej je finančně náročný a řada dětí na něj nedosáhne. Zástupce klubu odpověděl, že dětem, jejichž rodiny na to nemají, klub pomáhá najít sponzora. Milan Klepacz, Nezávislí (SPD, PRO), spočítal, že město přispívá zhruba 40 tisíc korun na jedno dítě v klubu, přitom v Třinci žije kolem 7 500 dětí."
+   "text": "Z řad zastupitelů zaznělo, že hokej je finančně náročný a řada dětí na něj nedosáhne. Zástupce klubu odpověděl, že dětem, jejichž rodiny na to nemají, klub pomáhá najít sponzora. Milan Klepacz, Nezávislí (SPD, PRO), spočítal, že město přispívá zhruba 40 tisíc korun na jedno dítě v klubu, přitom v Třinci žije kolem 7 500 dětí. U atletiky je to podle něj 1 700 korun na dítě."
+  },
+  {
+   "cas": "15:24",
+   "typ": "info",
+   "nadpis": "Turek se ptá na rozpis dotace",
+   "text": "Radim Turek, Nezávislí (SPD, PRO), procházel jednotlivé položky dotace, tedy ubytování, výstroj a pronájmy, a chtěl vědět, kolik z nich se opravdu dostane k dětem do 14 let. Zástupce klubu nabídl, že se s ním sejde a čísla s ním projde."
   }
  ]
 }
