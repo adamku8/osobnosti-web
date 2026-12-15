@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:15",
+ "aktualizovano": "12:17",
  "stav": "zive",
- "ted": "Primátor Marian Plucnar představuje nový jednací řád zastupitelstva.",
+ "ted": "Rozprava o novém jednacím řádu zastupitelstva.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -33,7 +33,19 @@
    "cas": "12:13",
    "typ": "bod",
    "nadpis": "Nový jednací řád zastupitelstva",
-   "text": "Primátor Marian Plucnar (Volte Třinec) předkládá nový jednací řád, který má nahradit ten z roku 2022. Upravuje mimo jiné výjimky pro mimořádná zasedání a neodkladné záležitosti."
+   "text": "Primátor Marian Plucnar (Volte Třinec) předkládá nový jednací řád, který má nahradit ten z roku 2022. Návrhy na program budou moci předkládat i výbory. Občané mají dál pět minut na vystoupení, zastupitelstvo jim čas může prodloužit. Lhůta pro náhradní zasedání se mění z 15 na 21 dnů."
+  },
+  {
+   "cas": "12:15",
+   "typ": "info",
+   "nadpis": "Větší změny až po novém roce",
+   "text": "Podle primátora jde teď o drobné úpravy. Větší změny chce vedení města projednat po novém roce v pracovní skupině, která se bude zabývat podněty zastupitelů."
+  },
+  {
+   "cas": "12:16",
+   "typ": "info",
+   "nadpis": "Dotaz na vyznačení změn",
+   "text": "Jan Mazoch (ANO) se ptal, proč v zaslaných materiálech nebyly změny jednacího řádu vyznačené. Orientovalo se mu v nich těžko a požádal, aby to příště bylo jinak."
   }
  ]
 }
