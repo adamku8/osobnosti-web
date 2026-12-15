@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:36",
+ "aktualizovano": "14:39",
  "stav": "zive",
- "ted": "Rozprava o rozpočtu pokračuje, dál se řeší vyplácení dotací po měsících.",
+ "ted": "Adam Kurzok mluví o penězích pro hokejovou mládež.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -485,6 +485,19 @@
    "typ": "info",
    "nadpis": "Skatepark a venkovní areál po Novém roce",
    "text": "Radim Turek, Nezávislí (SPD, PRO), se ptal na budoucnost staršího skateparku. STARS má podle svého zástupce první představu, jak venkovní areál rozvíjet. S vedením města ji bude řešit po Novém roce."
+  },
+  {
+   "cas": "14:37",
+   "typ": "citace",
+   "nadpis": "Adam Kurzok: hokej dělá Třinci jméno",
+   "text": "Adam Kurzok ocenil, že koalice pokračuje v nastaveném kurzu. Právě u hokeje se ale podle něj schválený návrh nejvíc liší od toho původního. Reklama, kterou hokej městu dělá, je podle něj nevyčíslitelná.",
+   "citace": [
+    {
+     "text": "Když kdokoliv v republice řekne Třinec, tak si lidi vybaví hokej.",
+     "kdo": "Adam Kurzok",
+     "strana": "Osobnosti pro Třinec"
+    }
+   ]
   }
  ]
 }
