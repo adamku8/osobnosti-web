@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:10",
+ "aktualizovano": "16:13",
  "stav": "zive",
- "ted": "Rozprava o členech finančního výboru.",
+ "ted": "Padl protinávrh na změnu ve finančním výboru, rozprava pokračuje.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -768,6 +768,25 @@
    "citace": [
     {
      "text": "Když se podíváte na počet hlasů, tak určitě tady paní Fremrová dostala víc hlasů než spousta zastupitelů dneska.",
+     "kdo": "Adam Kurzok",
+     "strana": "Osobnosti pro Třinec"
+    }
+   ]
+  },
+  {
+   "cas": "16:11",
+   "typ": "info",
+   "nadpis": "Protinávrh ke složení finančního výboru",
+   "text": "Dominik Klimek (ANO) navrhl, aby ve finančním výboru byla místo Lucie Fremrové ekonomka Magdalena Raszková. Uvedl, že vede třineckou obchodní akademii, dlouho předsedala osadnímu výboru na Kanadě a není v žádné straně."
+  },
+  {
+   "cas": "16:12",
+   "typ": "citace",
+   "nadpis": "Adam Kurzok: nový strategický plán po deseti letech",
+   "text": "Radim Turek, Nezávislí (SPD, PRO), předtím řekl, že strategický výbor byl pod vedením Adama Kurzoka v úpadku. Adam Kurzok s tím nesouhlasil.",
+   "citace": [
+    {
+     "text": "Strategický výbor byl v takovém úpadku, že schválil po deseti letech nový strategický plán. A když se podíváte do jeho zásad a projektů, tak i stávající vedení ve spoustě věcí navazuje.",
      "kdo": "Adam Kurzok",
      "strana": "Osobnosti pro Třinec"
     }
