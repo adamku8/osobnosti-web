@@ -1,5 +1,5 @@
 {
- "aktualizovano": "12:20",
+ "aktualizovano": "12:22",
  "stav": "zive",
  "ted": "Rozprava o jednacím řádu: řeší se začátek zasedání ve 12 hodin a pevný čas pro občany.",
  "zaznam": [
@@ -58,6 +58,12 @@
    "typ": "info",
    "nadpis": "Začátek ve 12:00 a pevná hodina pro občany",
    "text": "V rozpravě zazněla výhrada, proč se zasedání posouvají z 13. na 12. hodinu, když začátek ve 13 hodin mnohým vyhovoval víc. Padl i dotaz, proč v řádu rovnou není pevný čas pro občany, například od 15 do 16 hodin, a proč kvůli tomu má vznikat pracovní skupina."
+  },
+  {
+   "cas": "12:19",
+   "typ": "info",
+   "nadpis": "Materiály pět dní předem",
+   "text": "Zazněla i výtka, že zastupitelé dál dostávají materiály jen pět dní před zasedáním. Padl návrh lhůtu prodloužit, třeba na osm dní."
   }
  ]
 }
