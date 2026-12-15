@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:25",
+ "aktualizovano": "13:38",
  "stav": "zive",
- "ted": "Přestávka, pokračuje se v 13:35. Na řadě je rozpočet města na rok 2027.",
+ "ted": "Začalo projednávání rozpočtu města na rok 2027.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -311,6 +311,12 @@
    "nadpis": "Rada může do konce roku měnit rozpočet",
    "text": "Zastupitelstvo pověřilo radu změnami rozpočtu do konce roku 2026. Potom byla vyhlášena desetiminutová přestávka.",
    "vysledek": "24 pro, 0 proti, 1 se zdržel."
+  },
+  {
+   "cas": "13:36",
+   "typ": "bod",
+   "nadpis": "Rozpočet města na rok 2027",
+   "text": "Po přestávce začal hlavní bod dne: návrh rozpočtu města na rok 2027 a střednědobý výhled na roky 2028 a 2029. Jan Mazoch (ANO) se z další části zasedání omluvil."
   }
  ]
 }
