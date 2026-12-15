@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:25",
+ "aktualizovano": "16:26",
  "stav": "zive",
- "ted": "Schvalují se termíny zastupitelstev na rok 2027.",
+ "ted": "Na řadě je bod různé.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -863,6 +863,13 @@
    "typ": "bod",
    "nadpis": "Termíny zastupitelstev 2027",
    "text": "Na příští rok jsou navržená čtyři řádná zasedání. Když to bude potřeba, může se zastupitelstvo sejít i mimo ně."
+  },
+  {
+   "cas": "16:25",
+   "typ": "hlasovani",
+   "nadpis": "Termíny na rok 2027 schváleny",
+   "text": "Zastupitelstvo schválilo čtyři řádná zasedání v roce 2027. Nejbližší bude 9. března.",
+   "vysledek": "22 pro, 0 proti, 2 se zdrželi."
   }
  ]
 }
