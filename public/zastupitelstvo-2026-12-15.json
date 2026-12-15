@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:16",
+ "aktualizovano": "14:18",
  "stav": "zive",
- "ted": "Milan Klepacz se ptá na úvěr města a na náklady na úroky.",
+ "ted": "Rozprava o úvěru a o investicích, které se přesouvají do roku 2027.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -437,6 +437,12 @@
    "typ": "info",
    "nadpis": "Z úvěru je vyčerpáno 52 milionů",
    "text": "Na dotaz Milana Klepacze, Nezávislí (SPD, PRO), zaznělo, že město zatím vyčerpalo z úvěru 52 milionů korun. Do konce roku to má být 60 až 70 milionů. Peníze si bere postupně, podle potřeby."
+  },
+  {
+   "cas": "14:16",
+   "typ": "info",
+   "nadpis": "Úroky zhruba 5 milionů, úvěr do konce roku 2027",
+   "text": "Pět milionů korun na úroky je podle úřadu odhad, skutečnost bude záležet na tom, jak rychle půjdou stavby. Peníze z úvěru může město čerpat do konce roku 2027. Milan Klepacz se dál ptal, proč v plánu na příští rok chybí některé investice, které se z letoška přesouvají."
   }
  ]
 }
