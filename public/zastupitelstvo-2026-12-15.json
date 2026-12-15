@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:06",
+ "aktualizovano": "16:10",
  "stav": "zive",
- "ted": "Řeší se, kolik míst má mít opozice ve finančním a kontrolním výboru.",
+ "ted": "Rozprava o členech finančního výboru.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -759,6 +759,19 @@
    "typ": "info",
    "nadpis": "Má mít ve výborech většinu opozice?",
    "text": "Radim Turek, Nezávislí (SPD, PRO), chtěl, aby měla opozice většinu ve finančním a kontrolním výboru, protože to dřív prosazovali i někteří dnešní členové vedení. Oba výbory by podle něj měly mít devět členů. Výhrady měl i k některým jménům, včetně nominace Osobností do finančního výboru. Vedení města odpovědělo, že koalice v těchto výborech většinu nemá."
+  },
+  {
+   "cas": "16:08",
+   "typ": "citace",
+   "nadpis": "Adam Kurzok hájí nominaci Lucie Fremrové",
+   "text": "Dominik Klimek (ANO) nesouhlasil s tím, aby ve finančním výboru byla Lucie Fremrová, lídryně Osobností, protože ve volbách nebyla zvolena do zastupitelstva. Adam Kurzok připomněl, že ve výborech a komisích běžně pracovali i jiní lídři, kteří zvoleni nebyli. Podobně se vyjádřila i Ingrid Staszková (Volte Třinec): členství ve výboru podle ní nebrání, že někdo není zastupitel.",
+   "citace": [
+    {
+     "text": "Když se podíváte na počet hlasů, tak určitě tady paní Fremrová dostala víc hlasů než spousta zastupitelů dneska.",
+     "kdo": "Adam Kurzok",
+     "strana": "Osobnosti pro Třinec"
+    }
+   ]
   }
  ]
 }
