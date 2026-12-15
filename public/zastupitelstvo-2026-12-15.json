@@ -1,5 +1,5 @@
 {
- "aktualizovano": "13:01",
+ "aktualizovano": "13:02",
  "stav": "zive",
  "ted": "Zazněla výzva, aby se debata o hokeji přesunula k bodu, který je k ní určený.",
  "zaznam": [
@@ -208,9 +208,16 @@
   },
   {
    "cas": "12:59",
-   "typ": "info",
+   "typ": "citace",
    "nadpis": "O hokeji až v jeho bodě",
-   "text": "V technické poznámce zaznělo, že o dotaci se má mluvit až v bodě, který je k ní určený. Teď k ní totiž zastupitelé nemůžou podávat protinávrhy."
+   "text": "Adam Kurzok v technické poznámce upozornil, že k dotaci zatím nejde podávat protinávrhy, protože její bod teprve přijde na řadu.",
+   "citace": [
+    {
+     "text": "Pojďme se o hokej bavit v bodě, který je k tomu určen.",
+     "kdo": "Adam Kurzok",
+     "strana": "Osobnosti pro Třinec"
+    }
+   ]
   }
  ]
 }
