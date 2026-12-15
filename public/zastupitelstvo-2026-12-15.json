@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:17",
+ "aktualizovano": "16:20",
  "stav": "zive",
- "ted": "Zastupitelé projednávají zřízení osadních výborů.",
+ "ted": "Adam Kurzok se ptá na jednací řád výborů.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -811,6 +811,19 @@
    "typ": "bod",
    "nadpis": "Deset osadních výborů, nově i v Tyře",
    "text": "Primátor Marian Plucnar (Volte Třinec) navrhl zřídit deset osadních výborů místo dosavadních devíti, nový má vzniknout v Tyře. Zastupitelstvo dnes zvolí do každého prvního člena a ten navrhne zbytek výboru."
+  },
+  {
+   "cas": "16:18",
+   "typ": "hlasovani",
+   "nadpis": "Osadní výbory zřízeny",
+   "text": "Zastupitelstvo zřídilo deset osadních výborů a zvolilo do každého prvního člena. Ti do 25. února 2027 navrhnou další, schválí je příští zastupitelstvo.",
+   "vysledek": "23 pro, 0 proti, 0 se zdrželo, 1 nehlasoval."
+  },
+  {
+   "cas": "16:18",
+   "typ": "bod",
+   "nadpis": "Jednací řád výborů",
+   "text": "Zastupitelé projednávají nový jednací řád výborů. Mění se v něm hlavně ochrana osobních údajů a název výboru pro strategický rozvoj a urbanistiku."
   }
  ]
 }
