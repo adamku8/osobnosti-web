@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:48",
+ "aktualizovano": "13:51",
  "stav": "zive",
- "ted": "Rozprava o rozpočtu na rok 2027, odpovídá se na dotazy k akcím města.",
+ "ted": "Rozprava o rozpočtu na rok 2027, řeší se odměny zastupitelů a vedení města.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -341,6 +341,12 @@
    "typ": "info",
    "nadpis": "O 4 miliony méně na akce města",
    "text": "Zastupitel Klimek (ANO) se ptal, které akce se budou škrtat, když mají v rozpočtu o 4 miliony korun méně. Podle vedení města jde hlavně o jednorázové události z letošního roku, například oslavy 95 let města."
+  },
+  {
+   "cas": "13:49",
+   "typ": "info",
+   "nadpis": "Méně zastupitelů, ale vyšší odměny",
+   "text": "Dominik Klimek (ANO) se ptal, proč mají výdaje na odměny vzrůst o 330 tisíc korun, když je zastupitelů o šest méně. Podle odpovědi se odměny uvolněných zastupitelů zvyšují automaticky ze zákona."
   }
  ]
 }
