@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:31",
+ "aktualizovano": "12:32",
  "stav": "zive",
- "ted": "Zastupitelé řeší opravu střechy na Javorovém.",
+ "ted": "Rozprava o střeše na Javorovém pokračuje.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -108,6 +108,12 @@
    "typ": "info",
    "nadpis": "Střecha na Javorovém",
    "text": "Jan Mazoch (ANO) se ptal na provedení střechy na Javorovém, zarazily ho snímky z Facebooku. Podle odpovědi úřadu jde o starší záběry, problém řešil hned následující kontrolní den. Špatné plechy se sundaly a předělaly a dnes je to v pořádku."
+  },
+  {
+   "cas": "12:30",
+   "typ": "info",
+   "nadpis": "Práce na Javorovém přes zimu stojí",
+   "text": "Podle úřadu je střecha téměř hotová, chybí rovná pultová část a některé úpravy uvnitř. Opravu zdržel horší stav konstrukce, než se čekalo. Práce jsou teď kvůli bezpečnosti přerušené, zajišťuje se bezpečný vstup do budovy. Pokračovat se bude, až to počasí dovolí. Jan Mazoch (ANO) namítl, že podle odborníků, se kterými mluvil, nebyla chyba jen v jednom místě."
   }
  ]
 }
