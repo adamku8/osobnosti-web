@@ -133,7 +133,9 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 function vykresli(d) {
   document.getElementById('aktual').textContent = 'aktualizováno v ' + d.aktualizovano;
   const st = document.getElementById('stitek');
-  if (d.stav === 'skoncilo') { st.textContent = 'SKONČILO'; st.classList.add('konec'); } else { st.textContent = 'ŽIVĚ'; st.classList.remove('konec'); }
+  if (d.stav === 'skoncilo') { st.textContent = 'SKONČILO'; st.classList.add('konec'); live = null; ukazCtenare();
+    document.querySelector('.sub').textContent = 'Stručně a srozumitelně, co se dělo na druhém zasedání nového zastupitelstva. Psali jsme přímo ze sálu.';
+    document.querySelector('#ted .eyebrow').textContent = 'Zasedání skončilo'; } else { st.textContent = 'ŽIVĚ'; st.classList.remove('konec'); }
   const ted = document.getElementById('ted');
   ted.hidden = !d.ted; document.getElementById('tedText').textContent = d.ted || '';
   const ol = document.getElementById('zaznam'); ol.replaceChildren();
@@ -203,6 +205,7 @@ async function obnovLive() {
     const nyni = await citac(prihlasen ? 'get' : 'hit', 'live-' + ted);
     minuta = ted; if (!prihlasen) pamet('zm1215-live', String(ted));
     const predtim = await citac('get', 'live-' + (ted - 1)).catch(() => 0);   // klíč nemusí existovat
+    if (document.getElementById('stitek').textContent.trim() !== 'ŽIVĚ') return;   // zasedání mezitím skončilo
     live = Math.max(nyni, predtim, 1);
     ukazCtenare();
   } catch (e) { /* služba nedostupná: zůstane poslední známý počet */ }
