@@ -1,13 +1,19 @@
 {
  "aktualizovano": "12:10",
  "stav": "zive",
- "ted": "Druhé zasedání nového zastupitelstva je svoláno na dnešních 12:00. Záznam tu budeme průběžně doplňovat.",
+ "ted": "Jednání je přerušené. Radim Turek (Nezávislí, SPD, PRO) píše protinávrh k prvnímu bodu programu.",
  "zaznam": [
   {
    "cas": "12:06",
    "typ": "info",
-   "nadpis": "Připravujeme záznam",
-   "text": "Zasedání je svoláno na 12:00. Sledujeme ho ze sálu od 12:06, pokud začalo včas, úvodní minuty v záznamu chybí."
+   "nadpis": "Začátek záznamu",
+   "text": "Zasedání bylo svoláno na 12:00. Sledujeme ho ze sálu od 12:06, úvodní minuty proto v záznamu chybí."
+  },
+  {
+   "cas": "12:10",
+   "typ": "info",
+   "nadpis": "Přestávka kvůli protinávrhu",
+   "text": "Byla vyhlášena pauza. Radim Turek (Nezávislí, SPD, PRO) během ní píše protinávrh k prvnímu bodu programu."
   }
  ]
 }
