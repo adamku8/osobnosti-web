@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:41",
+ "aktualizovano": "14:44",
  "stav": "zive",
- "ted": "Adam Kurzok navrhl přidat hokejové mládeži půl milionu korun, na 15 milionů.",
+ "ted": "Krátká přestávka do 14:50, potom se hlasuje o dvou protinávrzích k rozpočtu.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -510,6 +510,12 @@
    "typ": "bod",
    "nadpis": "Protinávrh: 15 milionů pro hokejovou mládež",
    "text": "Adam Kurzok (Osobnosti pro Třinec) podal protinávrh k rozpočtu: zvýšit dotaci pro mládež HC Oceláři Třinec ze 14,5 na 15 milionů korun. Půl milionu by se vzalo z nespecifikované rezervy, takže celkové výdaje ani schodek města se nezmění. O návrhu se bude hlasovat."
+  },
+  {
+   "cas": "14:41",
+   "typ": "info",
+   "nadpis": "Dva protinávrhy a přestávka před hlasováním",
+   "text": "Hlasovat se bude o protinávrhu Adama Kurzoka na 15 milionů korun pro hokejovou mládež a o protinávrhu Milana Klepacze na rozpočtové provizorium. Úřad upozornil, že k provizoriu chybějí pravidla, kterými by se město řídilo. Na žádost z řad zastupitelů je před hlasováním krátká přestávka."
   }
  ]
 }
