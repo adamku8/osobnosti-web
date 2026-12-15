@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:15",
+ "aktualizovano": "13:18",
  "stav": "zive",
- "ted": "Rozprava o změnách rozpočtu během roku a o čerpání úvěru na investice.",
+ "ted": "Úřad vysvětluje přesuny peněz mezi investicemi placenými z úvěru.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -273,6 +273,18 @@
    "typ": "info",
    "nadpis": "Rozpočet: zákon, nebo plán?",
    "text": "Z řad zastupitelů zazněla výhrada, že se během roku zásadně měnilo, na které investice půjdou peníze ze schváleného úvěru 200 milionů korun. Schválený rozpočet by podle ní měl platit jako zákon. Náměstkyně Ingrid Staszková odpověděla, že rozpočet je plán, který se mění podle příjmů a výdajů. Čísla k čerpání úvěru slíbila probrat u rozpočtu na rok 2027."
+  },
+  {
+   "cas": "13:15",
+   "typ": "info",
+   "nadpis": "Proč je změn rozpočtu tolik",
+   "text": "Podle úřadu jsou většinou změn přijaté dotace, které přes rozpočet města jen procházejí k příspěvkovým organizacím a rozpočtovat se musí."
+  },
+  {
+   "cas": "13:16",
+   "typ": "info",
+   "nadpis": "Přesuny mezi investicemi",
+   "text": "Plánované akce se podle úřadu neruší. Některé se podařilo vysoutěžit levněji a ušetřené peníze se přesunuly na jinou akci, která se má také platit z úvěru. Příkladem je ulice Staroměstská, odkud šlo 9 milionů korun na most u Sedláčka."
   }
  ]
 }
