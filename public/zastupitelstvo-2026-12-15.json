@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:53",
+ "aktualizovano": "12:56",
  "stav": "zive",
- "ted": "Na dotazy k dotaci odpovídá zástupce mládeže HC Oceláři Třinec.",
+ "ted": "Rozprava o podpoře hokejové mládeže a o tom, jestli má rozhodovat bydliště dětí.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -187,6 +187,12 @@
    "typ": "info",
    "nadpis": "Odpovídá zástupce hokejové mládeže",
    "text": "Vedení města pozvalo zástupce klubu, aby odpověděl přímo. Podle něj jde žádost celá na mládež, konkrétně na nově zřízenou kategorii U16. Upozornil, že v tomto věku mezi chlapci bývají velké rozdíly ve vyspělosti a je potřeba se jim věnovat."
+  },
+  {
+   "cas": "12:53",
+   "typ": "info",
+   "nadpis": "Kolik stojí nová kategorie a kdo je z Třince",
+   "text": "Nová kategorie U16 vyjde podle zástupce klubu na víc než 3,5 milionu korun. Klub potřebuje nové trenéry, prostory, výstroj a dopravu na zápasy, od města na ni nechce celou částku. Rozlišování podle bydliště označil za slabý argument. Připomněl, že město opravilo i kino Kosmos a u vstupenek nikdo neřeší, kdo je z Třince."
   }
  ]
 }
