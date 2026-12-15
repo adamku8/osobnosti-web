@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:13",
+ "aktualizovano": "14:16",
  "stav": "zive",
- "ted": "Rozprava o rozpočtu na rok 2027 pokračuje odpověďmi úřadu.",
+ "ted": "Milan Klepacz se ptá na úvěr města a na náklady na úroky.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -425,6 +425,18 @@
    "typ": "info",
    "nadpis": "Výnosy z parkování úřad dodá",
    "text": "Kolik město získá z parkomatů a parkovacího domu Sosna, úřad na místě nevěděl. Údaje za poslední rok slíbil připravit."
+  },
+  {
+   "cas": "14:13",
+   "typ": "info",
+   "nadpis": "Bezpečnost na silnicích",
+   "text": "Bezpečnost patří podle vedení města k jeho programovým prioritám, částka v rozpočtu je začátek. Vedení teď zjišťuje, jaké studie už jsou hotové. Podklady má připravit strategický výbor a komise dopravy."
+  },
+  {
+   "cas": "14:15",
+   "typ": "info",
+   "nadpis": "Z úvěru je vyčerpáno 52 milionů",
+   "text": "Na dotaz Milana Klepacze, Nezávislí (SPD, PRO), zaznělo, že město zatím vyčerpalo z úvěru 52 milionů korun. Do konce roku to má být 60 až 70 milionů. Peníze si bere postupně, podle potřeby."
   }
  ]
 }
