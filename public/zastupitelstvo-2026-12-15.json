@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:59",
+ "aktualizovano": "16:02",
  "stav": "zive",
- "ted": "Zastupitelé rozhodují, kdo bude město zastupovat v Regionální radě.",
+ "ted": "Zastupitelé doplňují členy výborů.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -734,6 +734,19 @@
    "typ": "bod",
    "nadpis": "Kdo zastoupí město v Regionální radě",
    "text": "Město chce dál spolupracovat s Regionální radou rozvoje a spolupráce se sídlem v Třinci. Na jejích valných hromadách ho má místo Iva Kalety nově zastupovat primátor Marian Plucnar (Volte Třinec)."
+  },
+  {
+   "cas": "15:59",
+   "typ": "hlasovani",
+   "nadpis": "Regionální rada: město zastoupí primátor",
+   "text": "Zastupitelstvo určilo primátora Mariana Plucnara zástupcem města v Regionální radě rozvoje a spolupráce.",
+   "vysledek": "23 pro, 0 proti, 0 se zdrželo, 1 nehlasoval."
+  },
+  {
+   "cas": "15:59",
+   "typ": "bod",
+   "nadpis": "Doplnění členů výborů",
+   "text": "Návrhy na členy výborů podle primátora Plucnara vznikly po jednání napříč stranami. Dominik Klimek (ANO) se ptal, proč mají finanční a kontrolní výbor méně členů než dřív, když je zákon městu přímo ukládá. Podle primátora jde o efektivnější práci. Výbor pro strategický rozvoj má devět členů stejně jako v minulém období."
   }
  ]
 }
