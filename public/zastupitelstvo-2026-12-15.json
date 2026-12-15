@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:01",
+ "aktualizovano": "15:04",
  "stav": "zive",
- "ted": "Zastupitelé hlasují o změně smlouvy se společností TRISIA.",
+ "ted": "Řeší se peníze pro TRISIA na kulturu v roce 2027.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -557,6 +557,19 @@
    "typ": "bod",
    "nadpis": "TRISIA: změna smlouvy bez peněz navíc",
    "text": "Náměstkyně Ewa Troszok (Volte Třinec) vysvětlila, že jde o technickou úpravu letošní smlouvy o dotaci. Doplňují se do ní dvě už provedené akce za necelých 500 tisíc korun bez DPH, aby je společnost mohla vyúčtovat. Dotace se tím nezvyšuje. Zastupitel Wania (KDU-ČSL) předem oznámil, že je v představenstvu TRISIA."
+  },
+  {
+   "cas": "15:01",
+   "typ": "hlasovani",
+   "nadpis": "Změna smlouvy s TRISIA schválena",
+   "text": "Zastupitelstvo schválilo technickou úpravu smlouvy o letošní dotaci.",
+   "vysledek": "23 pro, 0 proti, 1 se zdržel."
+  },
+  {
+   "cas": "15:02",
+   "typ": "bod",
+   "nadpis": "Peníze pro TRISIA na rok 2027",
+   "text": "Náměstkyně Ewa Troszok (Volte Třinec) předložila pověření, podle kterého bude TRISIA v roce 2027 zajišťovat kulturu pro veřejnost. Částka roste kvůli cenám kultury, techniky a energií, na opravy budovy zůstává 750 tisíc korun. Peníze jsou záloha, skutečné náklady se zúčtují vždy do 15. února. Milan Klepacz, Nezávislí (SPD, PRO), upozornil, že město podle jeho výpočtu přispívá necelých 6 000 korun na každou sedačku v hledišti."
   }
  ]
 }
