@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:26",
+ "aktualizovano": "16:27",
  "stav": "zive",
- "ted": "Na řadě je bod různé.",
+ "ted": "Poslední bod: různé.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -870,6 +870,12 @@
    "nadpis": "Termíny na rok 2027 schváleny",
    "text": "Zastupitelstvo schválilo čtyři řádná zasedání v roce 2027. Nejbližší bude 9. března.",
    "vysledek": "22 pro, 0 proti, 2 se zdrželi."
+  },
+  {
+   "cas": "16:25",
+   "typ": "info",
+   "nadpis": "Pozvánky na advent",
+   "text": "Náměstkyně Ewa Troszok (Volte Třinec) pozvala na adventní podvečery, program v muzeu, nedělní koncert sboru Hutník v třineckém kostele a živý betlém v Oldřichovicích. Poděkovala i okrajovým částem města za akce, které pořádají."
   }
  ]
 }
