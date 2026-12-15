@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:18",
+ "aktualizovano": "13:20",
  "stav": "zive",
- "ted": "Úřad vysvětluje přesuny peněz mezi investicemi placenými z úvěru.",
+ "ted": "Zastupitelé projednávají mezitímní účetní závěrku města k 30. září.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -285,6 +285,19 @@
    "typ": "info",
    "nadpis": "Přesuny mezi investicemi",
    "text": "Plánované akce se podle úřadu neruší. Některé se podařilo vysoutěžit levněji a ušetřené peníze se přesunuly na jinou akci, která se má také platit z úvěru. Příkladem je ulice Staroměstská, odkud šlo 9 milionů korun na most u Sedláčka."
+  },
+  {
+   "cas": "13:19",
+   "typ": "hlasovani",
+   "nadpis": "Změny rozpočtu vzaty na vědomí",
+   "text": "Zastupitelstvo vzalo na vědomí provedená rozpočtová opatření a plnění rozpočtu k 30. září 2026. Na dotaz, proč se plán a skutečná cena staveb tak liší, úřad odpověděl, že plán vychází z rozpočtu projektanta a konečnou cenu určí až veřejná zakázka.",
+   "vysledek": "22 pro, 0 proti, 3 se zdrželi."
+  },
+  {
+   "cas": "13:19",
+   "typ": "bod",
+   "nadpis": "Mezitímní účetní závěrka",
+   "text": "Náměstkyně Ingrid Staszková (Volte Třinec) předkládá účetní závěrku města sestavenou k 30. září 2026. Ukládá to vyhláška."
   }
  ]
 }
