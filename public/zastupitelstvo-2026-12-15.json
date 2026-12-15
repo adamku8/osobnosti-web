@@ -1,7 +1,7 @@
 {
  "aktualizovano": "12:13",
  "stav": "zive",
- "ted": "Pauza skončila. Zastupitelé hlasují o programu zasedání.",
+ "ted": "Program je schválený v původní podobě. Zastupitelé určují ověřovatele zápisu.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -19,7 +19,14 @@
    "cas": "12:11",
    "typ": "hlasovani",
    "nadpis": "Návrh na změnu programu",
-   "text": "Radim Turek, Nezávislí (SPD, PRO), navrhl projednat body 15, 16 a 17 ještě před rozpočtem, který je v programu jako bod 10. Zastupitelé hlasovali nejdřív o tomto návrhu, potom o programu v původně rozeslané podobě. Výsledky doplníme."
+   "text": "Radim Turek, Nezávislí (SPD, PRO), navrhl projednat body 15, 16 a 17 ještě před rozpočtem, který je v programu jako bod 10. Návrh neprošel, zasedání jede podle programu z pozvánky.",
+   "vysledek": "Původní program: 16 pro, 3 proti, 5 se zdrželo."
+  },
+  {
+   "cas": "12:12",
+   "typ": "bod",
+   "nadpis": "Ověřovatelé zápisu",
+   "text": "Navržené ověřovatelky usnesení a zápisu jsou Ewa Troszok a Ingrid Staszková, náhradníci Pavla Golasowská a Robin Lotko."
   }
  ]
 }
