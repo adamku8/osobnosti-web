@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:59",
+ "aktualizovano": "15:00",
  "stav": "zive",
- "ted": "Zastupitelé hlasují o nových pravidlech pro dotace z rozpočtu města.",
+ "ted": "Na řadě jsou body ke společnosti TRISIA.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -260,7 +260,7 @@
    "typ": "hlasovani",
    "nadpis": "Zpráva o činnosti rady",
    "text": "Zastupitelstvo zprávu schválilo po zhruba 45 minutách rozpravy, nejvíc o Javorovém, náměstí a hokejové mládeži.",
-   "vysledek": "25 pro, 0 proti, 0 se zdrželo."
+   "vysledek": "25 pro, 0 proti, 0 se zdrželo. Pro byly všechny strany."
   },
   {
    "cas": "13:11",
@@ -544,6 +544,13 @@
    "typ": "bod",
    "nadpis": "Nová pravidla pro dotace",
    "text": "Náměstkyně Ewa Troszok (Volte Třinec) předložila upravená pravidla pro dotace města, platit mají od 1. ledna 2027. Reagují na nové evropské předpisy. Milan Klepacz, Nezávislí (SPD, PRO), se ptal, proč se dotace nevyplácejí po měsících. Podle odpovědi se jednorázové vyplacení týká menších dotací do 250 tisíc korun."
+  },
+  {
+   "cas": "14:59",
+   "typ": "hlasovani",
+   "nadpis": "Nová pravidla pro dotace schválena",
+   "text": "Zastupitelstvo schválilo upravená pravidla pro dotace z rozpočtu města, platit budou od 1. ledna 2027.",
+   "vysledek": "23 pro, 0 proti, 0 se zdrželo, 1 nehlasoval."
   }
  ]
 }
