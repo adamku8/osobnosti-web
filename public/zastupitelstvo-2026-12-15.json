@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:25",
+ "aktualizovano": "12:27",
  "stav": "zive",
- "ted": "Jednací řád je schválený. Na programu je přehled plnění úkolů uložených zastupitelstvem.",
+ "ted": "Zastupitelé projednávají zprávu o činnosti rady města.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -86,9 +86,16 @@
   },
   {
    "cas": "12:24",
-   "typ": "bod",
+   "typ": "hlasovani",
    "nadpis": "Plnění úkolů zastupitelstva",
-   "text": "Zastupitelé projednávají přehled plnění úkolů, které zastupitelstvo dříve uložilo."
+   "text": "Z ustavujícího zasedání zbývaly čtyři úkoly, všechny se týkaly doplnění členů výborů. Podle vedení města jsou splněné, nominace přijdou na řadu v bodě 23. Zastupitelstvo vzalo přehled na vědomí.",
+   "vysledek": "24 pro, 0 proti, 0 se zdrželo."
+  },
+  {
+   "cas": "12:26",
+   "typ": "bod",
+   "nadpis": "Zpráva o činnosti rady města",
+   "text": "Primátor Marian Plucnar shrnul, že od minulého řádného zasedání se rada sešla pětkrát ještě ve starém volebním období a třikrát v novém."
   }
  ]
 }
