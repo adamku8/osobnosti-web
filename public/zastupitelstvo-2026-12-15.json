@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:55",
+ "aktualizovano": "14:56",
  "stav": "zive",
- "ted": "Na řadě je protinávrh Milana Klepacze na rozpočtové provizorium.",
+ "ted": "Rozpočet na rok 2027 je schválený. Na řadě je bod 11, změny rozpočtu radou v roce 2027.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -517,6 +517,20 @@
    "nadpis": "Půl milionu navíc pro hokejovou mládež neprošlo",
    "text": "Zastupitelstvo nepřijalo protinávrh Adama Kurzoka zvýšit dotaci pro mládež HC Oceláři Třinec na 15 milionů korun.",
    "vysledek": "4 pro, 9 proti, 3 se zdrželi, ostatní nehlasovali."
+  },
+  {
+   "cas": "14:54",
+   "typ": "hlasovani",
+   "nadpis": "Rozpočtové provizorium neprošlo",
+   "text": "Zastupitelstvo nepřijalo protinávrh Milana Klepacze, Nezávislí (SPD, PRO), začít rok 2027 s rozpočtovým provizoriem do března.",
+   "vysledek": "8 pro, 16 proti, 0 se zdrželo."
+  },
+  {
+   "cas": "14:55",
+   "typ": "hlasovani",
+   "nadpis": "Rozpočet na rok 2027 schválen",
+   "text": "Zastupitelstvo schválilo rozpočet města na rok 2027 v původní podobě. Výdaje jsou 1,38 miliardy korun, příjmy 1,22 miliardy.",
+   "vysledek": "16 pro, 5 proti, 3 se zdrželi."
   }
  ]
 }
