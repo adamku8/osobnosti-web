@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:23",
+ "aktualizovano": "13:25",
  "stav": "zive",
- "ted": "Zastupitelé hlasují o tom, zda rada může do konce roku sama měnit rozpočet.",
+ "ted": "Přestávka, pokračuje se v 13:35. Na řadě je rozpočet města na rok 2027.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -304,6 +304,13 @@
    "typ": "bod",
    "nadpis": "Změny rozpočtu do konce roku",
    "text": "Náměstkyně Ingrid Staszková (Volte Třinec) požádala zastupitele, aby radu pověřili změnami rozpočtu do konce roku 2026. V posledních dvou týdnech můžou ještě přijít dotace nebo jiné věci k řešení a kvůli nim by se jinak muselo svolávat další zastupitelstvo."
+  },
+  {
+   "cas": "13:22",
+   "typ": "hlasovani",
+   "nadpis": "Rada může do konce roku měnit rozpočet",
+   "text": "Zastupitelstvo pověřilo radu změnami rozpočtu do konce roku 2026. Potom byla vyhlášena desetiminutová přestávka.",
+   "vysledek": "24 pro, 0 proti, 1 se zdržel."
   }
  ]
 }
