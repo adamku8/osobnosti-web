@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:13",
+ "aktualizovano": "13:15",
  "stav": "zive",
- "ted": "Zastupitelé projednávají rozpočtová opatření, která během roku schválila rada.",
+ "ted": "Rozprava o změnách rozpočtu během roku a o čerpání úvěru na investice.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -267,6 +267,12 @@
    "typ": "bod",
    "nadpis": "Změny rozpočtu během roku",
    "text": "Náměstkyně Ingrid Staszková (Volte Třinec) předložila přehled rozpočtových opatření, která rada schválila od zářijového zasedání, a plnění rozpočtu ke konci září. Z řad zastupitelů zazněl dotaz, jestli by jich nemohlo být méně. Poslední má číslo 115, což je skoro jedna změna na každý druhý pracovní den. Další dotaz mířil na to, kolik město letos vyčerpalo z úvěru."
+  },
+  {
+   "cas": "13:13",
+   "typ": "info",
+   "nadpis": "Rozpočet: zákon, nebo plán?",
+   "text": "Z řad zastupitelů zazněla výhrada, že se během roku zásadně měnilo, na které investice půjdou peníze ze schváleného úvěru 200 milionů korun. Schválený rozpočet by podle ní měl platit jako zákon. Náměstkyně Ingrid Staszková odpověděla, že rozpočet je plán, který se mění podle příjmů a výdajů. Čísla k čerpání úvěru slíbila probrat u rozpočtu na rok 2027."
   }
  ]
 }
