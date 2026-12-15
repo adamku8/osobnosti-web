@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:56",
+ "aktualizovano": "15:59",
  "stav": "zive",
- "ted": "Rozprava o odměnách zastupitelů pokračuje.",
+ "ted": "Zastupitelé rozhodují, kdo bude město zastupovat v Regionální radě.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -721,6 +721,19 @@
    "typ": "info",
    "nadpis": "Že by lidí bez domova ubylo, říct nejde",
    "text": "Náměstkyně Golasowská uznala, že nemůže tvrdit, že lidí bez domova za čtyři roky ubylo. Podle ní do Třince přicházejí i z okolí, kde takové služby nejsou. Na bezpečnosti v centru město spolupracuje s městskou policií. Náměstkyně Ingrid Staszková (Volte Třinec) dodala, že podobné projekty jako Stravenka zavádějí jiná města až teď."
+  },
+  {
+   "cas": "15:57",
+   "typ": "hlasovani",
+   "nadpis": "Nová pravidla odměn schválena",
+   "text": "Zastupitelstvo schválilo nová pravidla pro odměny zastupitelů a členů výborů a komisí.",
+   "vysledek": "22 pro, 0 proti, 2 se zdrželi."
+  },
+  {
+   "cas": "15:57",
+   "typ": "bod",
+   "nadpis": "Kdo zastoupí město v Regionální radě",
+   "text": "Město chce dál spolupracovat s Regionální radou rozvoje a spolupráce se sídlem v Třinci. Na jejích valných hromadách ho má místo Iva Kalety nově zastupovat primátor Marian Plucnar (Volte Třinec)."
   }
  ]
 }
