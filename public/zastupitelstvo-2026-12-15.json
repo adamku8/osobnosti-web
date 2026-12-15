@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:16",
+ "aktualizovano": "16:17",
  "stav": "zive",
- "ted": "Členové výborů jsou schválení. Na řadě jsou osadní výbory.",
+ "ted": "Zastupitelé projednávají zřízení osadních výborů.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -805,6 +805,12 @@
    "nadpis": "Členové výborů schváleni",
    "text": "Zastupitelstvo doplnilo členy výborů podle původního návrhu.",
    "vysledek": "16 pro, 2 proti, 6 se zdrželo."
+  },
+  {
+   "cas": "16:16",
+   "typ": "bod",
+   "nadpis": "Deset osadních výborů, nově i v Tyře",
+   "text": "Primátor Marian Plucnar (Volte Třinec) navrhl zřídit deset osadních výborů místo dosavadních devíti, nový má vzniknout v Tyře. Zastupitelstvo dnes zvolí do každého prvního člena a ten navrhne zbytek výboru."
   }
  ]
 }
