@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:00",
+ "aktualizovano": "14:03",
  "stav": "zive",
- "ted": "Rozprava o rozpočtu na rok 2027: dotaz na schodiště autobusového stanoviště.",
+ "ted": "Radim Turek se ptá na jednotlivé položky rozpočtu na rok 2027.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -377,6 +377,12 @@
    "typ": "info",
    "nadpis": "Schodiště u autobusového stanoviště",
    "text": "Radim Turek, Nezávislí (SPD, PRO), se ptal na 1,5 milionu korun na schodiště u výpravní budovy autobusového stanoviště. Zajímalo ho, o které schodiště jde a jestli se na něj při nedávné rekonstrukci zapomnělo."
+  },
+  {
+   "cas": "14:00",
+   "typ": "info",
+   "nadpis": "Městské televizní zpravodajství za 1,9 milionu",
+   "text": "Radim Turek, Nezávislí (SPD, PRO), navrhl přehodnotit televizní zpravodajství, za které město platí 1,9 milionu korun ročně, a vypsat na něj nové výběrové řízení. Ptal se i na 5,3 milionu na výpočetní techniku a na růst výdajů na zimní údržbu silnic."
   }
  ]
 }
