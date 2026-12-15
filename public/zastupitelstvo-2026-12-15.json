@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:43",
+ "aktualizovano": "12:45",
  "stav": "zive",
- "ted": "Rozprava ke zprávě o činnosti rady pokračuje, řeší se právo zastupitelů ptát se a dostávat odpovědi od úřadu.",
+ "ted": "Rozprava pokračuje, vrací se k vizi Javorového.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -157,6 +157,18 @@
    "typ": "info",
    "nadpis": "Právo ptát se na zastupitelstvu",
    "text": "Radim Turek, Nezávislí (SPD, PRO), reagoval na výzvu, aby se dotazy řešily předem na odborech. Podle něj má zastupitel právo ptát se přímo na zasedání a před veřejností. Postěžoval si také, že mu úřad nejdřív odmítl poskytnout informace, o které žádal."
+  },
+  {
+   "cas": "12:43",
+   "typ": "info",
+   "nadpis": "Bruslení na náměstí TGM?",
+   "text": "Radim Turek, Nezávislí (SPD, PRO), se ptal, jestli má být na náměstí T. G. Masaryka opravdu kluziště, nebo to byl vtip předchozího vedení. Náměstkyně Ingrid Staszková (Volte Třinec) odpověděla, že se tím vedení vážně zabývá. Nešlo by o ledovou plochu, ale o bruslení pro děti na speciálních panelech z umělého ledu."
+  },
+  {
+   "cas": "12:44",
+   "typ": "info",
+   "nadpis": "Vize Javorového už u zastupitelů byla",
+   "text": "K dotazu, kde je vize Javorového, zaznělo, že ji Radimu Turkovi ukazovali v kanceláři náměstkyně Staszkové a že ji dřív dostali e-mailem všichni tehdejší zastupitelé."
   }
  ]
 }
