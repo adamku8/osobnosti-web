@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:00",
+ "aktualizovano": "15:01",
  "stav": "zive",
- "ted": "Na řadě jsou body ke společnosti TRISIA.",
+ "ted": "Zastupitelé hlasují o změně smlouvy se společností TRISIA.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -551,6 +551,12 @@
    "nadpis": "Nová pravidla pro dotace schválena",
    "text": "Zastupitelstvo schválilo upravená pravidla pro dotace z rozpočtu města, platit budou od 1. ledna 2027.",
    "vysledek": "23 pro, 0 proti, 0 se zdrželo, 1 nehlasoval."
+  },
+  {
+   "cas": "15:00",
+   "typ": "bod",
+   "nadpis": "TRISIA: změna smlouvy bez peněz navíc",
+   "text": "Náměstkyně Ewa Troszok (Volte Třinec) vysvětlila, že jde o technickou úpravu letošní smlouvy o dotaci. Doplňují se do ní dvě už provedené akce za necelých 500 tisíc korun bez DPH, aby je společnost mohla vyúčtovat. Dotace se tím nezvyšuje. Zastupitel Wania (KDU-ČSL) předem oznámil, že je v představenstvu TRISIA."
   }
  ]
 }
