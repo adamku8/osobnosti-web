@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:10",
+ "aktualizovano": "13:13",
  "stav": "zive",
- "ted": "Zastupitelé hlasují o zprávě o činnosti rady města.",
+ "ted": "Zastupitelé projednávají rozpočtová opatření, která během roku schválila rada.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -254,6 +254,19 @@
    "typ": "info",
    "nadpis": "Průhlednější peníze pro sport",
    "text": "Radní Přemysl Zbončák (Volte Třinec) řekl, že požadavek na větší průhlednost peněz, které jdou do sportu, bude jedním z hlavních úkolů komise pro sport. Tím rozprava ke zprávě o činnosti rady skončila."
+  },
+  {
+   "cas": "13:10",
+   "typ": "hlasovani",
+   "nadpis": "Zpráva o činnosti rady",
+   "text": "Zastupitelstvo zprávu schválilo po zhruba 45 minutách rozpravy, nejvíc o Javorovém, náměstí a hokejové mládeži.",
+   "vysledek": "25 pro, 0 proti, 0 se zdrželo."
+  },
+  {
+   "cas": "13:11",
+   "typ": "bod",
+   "nadpis": "Změny rozpočtu během roku",
+   "text": "Náměstkyně Ingrid Staszková (Volte Třinec) předložila přehled rozpočtových opatření, která rada schválila od zářijového zasedání, a plnění rozpočtu ke konci září. Z řad zastupitelů zazněl dotaz, jestli by jich nemohlo být méně. Poslední má číslo 115, což je skoro jedna změna na každý druhý pracovní den. Další dotaz mířil na to, kolik město letos vyčerpalo z úvěru."
   }
  ]
 }
