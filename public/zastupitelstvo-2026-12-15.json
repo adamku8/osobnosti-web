@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:09",
+ "aktualizovano": "14:11",
  "stav": "zive",
- "ted": "Vedení města a úřad odpovídají na dotazy k položkám rozpočtu.",
+ "ted": "Úřad vysvětluje, proč rostou výdaje na údržbu silnic a chodníků.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -407,6 +407,12 @@
    "typ": "info",
    "nadpis": "Televizní zpravodajství zatím zůstává",
    "text": "Vedení města o změně televizního zpravodajství uvažuje a chce o ní jednat. Hned ho ale rušit nechce, aby lidé nepřišli o vysílání, které začíná po Novém roce."
+  },
+  {
+   "cas": "14:09",
+   "typ": "info",
+   "nadpis": "Zimní údržba: za listopad 4,1 milionu",
+   "text": "Jen za letošní listopad stála zimní údržba město zhruba 4,1 milionu korun. Podle úřadu je víc ledovek i sněhu a soli se už vysypalo tolik, jako dřív za celou zimu. Položka v rozpočtu zahrnuje i běžnou údržbu silnic, chodníků, mostů a lávek."
   }
  ]
 }
