@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:42",
+ "aktualizovano": "15:44",
  "stav": "zive",
- "ted": "Na řadě jsou nová pravidla pro odměny zastupitelů.",
+ "ted": "Řeší se, proč mají růst odměny neuvolněných náměstků.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -690,7 +690,13 @@
    "cas": "15:40",
    "typ": "bod",
    "nadpis": "Odměny zastupitelů",
-   "text": "Primátor Marian Plucnar (Volte Třinec) představil nová pravidla odměňování. Odměny se mají řídit tabulkami ministerstva vnitra, takže se pravidla nebudou muset každý rok měnit. Na odměny členů rady půjde podle něj o 7 % méně. Dva odstavce z návrhu den před zasedáním vypadly, protože jejich schválení nebylo po jednání s ministerstvem doporučeno."
+   "text": "Primátor Marian Plucnar (Volte Třinec) představil nová pravidla odměňování. Odměny se mají řídit tabulkami ministerstva vnitra, takže se pravidla nebudou muset každý rok měnit. Na odměny členů rady půjde podle něj o 7 % méně, u výborů a komisí odměny porostou. Celkově mají náklady klesnout zhruba o 1 %. Dva odstavce z návrhu den před zasedáním vypadly, protože jejich schválení nebylo po jednání s ministerstvem doporučeno. Radní Matlák požádal, aby za prosinec žádnou odměnu nedostal."
+  },
+  {
+   "cas": "15:42",
+   "typ": "info",
+   "nadpis": "Klimek: náměstek místo 30 tisíc 47 tisíc?",
+   "text": "Dominik Klimek (ANO) upozornil, že odměna neuvolněného náměstka podle jeho výpočtu vzroste z 30 tisíc korun na začátku minulého období na zhruba 47 tisíc. Přitom dřív podle něj zaznělo, že vyšší nebude. Odpovídá zastupitel Martin Dinh (Volte Třinec), který k odměnám připravil rozbor."
   }
  ]
 }
