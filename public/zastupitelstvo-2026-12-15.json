@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:56",
+ "aktualizovano": "14:59",
  "stav": "zive",
- "ted": "Rozpočet na rok 2027 je schválený. Na řadě je bod 11, změny rozpočtu radou v roce 2027.",
+ "ted": "Zastupitelé hlasují o nových pravidlech pro dotace z rozpočtu města.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -531,6 +531,19 @@
    "nadpis": "Rozpočet na rok 2027 schválen",
    "text": "Zastupitelstvo schválilo rozpočet města na rok 2027 v původní podobě. Výdaje jsou 1,38 miliardy korun, příjmy 1,22 miliardy.",
    "vysledek": "16 pro, 5 proti, 3 se zdrželi."
+  },
+  {
+   "cas": "14:56",
+   "typ": "hlasovani",
+   "nadpis": "Rada může měnit rozpočet i v roce 2027",
+   "text": "Zastupitelstvo pověřilo radu změnami rozpočtu v roce 2027, aby se kvůli každé přijaté dotaci nebo jiné změně nemuselo svolávat zasedání.",
+   "vysledek": "19 pro, 0 proti, 5 se zdrželo."
+  },
+  {
+   "cas": "14:57",
+   "typ": "bod",
+   "nadpis": "Nová pravidla pro dotace",
+   "text": "Náměstkyně Ewa Troszok (Volte Třinec) předložila upravená pravidla pro dotace města, platit mají od 1. ledna 2027. Reagují na nové evropské předpisy. Milan Klepacz, Nezávislí (SPD, PRO), se ptal, proč se dotace nevyplácejí po měsících. Podle odpovědi se jednorázové vyplacení týká menších dotací do 250 tisíc korun."
   }
  ]
 }
