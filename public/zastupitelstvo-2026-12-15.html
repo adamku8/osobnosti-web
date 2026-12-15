@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Zastupitelstvo Třince 15. 12. 2026 – průběžný záznam</title>
+<meta name="description" content="Stručný průběžný záznam 2. zasedání Zastupitelstva města Třince 15. prosince 2026.">
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Průběžný záznam zasedání: hlavička se stavem → rámeček „Právě teď“ → časová osa od nejnovějšího.
+   Brand OPT v2.0: bílá jediná plocha, antracit přes alfu, Signal Blue pro strukturu, Brand Red jen štítek ŽIVĚ. */
+:root {
+  color-scheme: light;
+  --paper:#FFFFFF; --ink:#323232; --ink-72:rgba(50,50,50,.72); --ink-55:rgba(50,50,50,.55); --ink-14:rgba(50,50,50,.14);
+  --blue:#003B8E; --blue-08:rgba(0,59,142,.07); --red:#FF2D2D;
+  --display:"Montserrat","Avenir Next","Segoe UI",Arial,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.55 var(--body); font-variant-numeric:tabular-nums; }
+.wrap { max-width:760px; margin:0 auto; padding:24px 16px 64px; }
+a { color:var(--blue); }
+.eyebrow { font:600 12px/1.3 var(--display); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-55); margin:8px 0 8px; }
+h1 { font:800 clamp(28px,7vw,46px)/1.02 var(--display); text-transform:uppercase; letter-spacing:-.01em; margin:0 0 10px; text-wrap:balance; }
+.sub { color:var(--ink-72); margin:0 0 16px; }
+.stav { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; font-size:14px; color:var(--ink-72); }
+.zive { background:var(--red); color:#fff; font:800 12px/1 var(--display); letter-spacing:.1em; padding:6px 9px; }
+.zive.konec { background:var(--ink); }
+#zvuk { font:600 13px/1 var(--body); color:var(--blue); background:#fff; border:1.5px solid var(--blue); padding:6px 10px; cursor:pointer; }
+#zvuk[aria-pressed="true"] { background:var(--blue); color:#fff; }
+#ted { margin:22px 0 0; border:2px solid var(--blue); padding:14px 16px; }
+#ted .eyebrow { margin:0 0 6px; color:var(--blue); }
+#ted p { margin:0; font-size:18px; font-weight:500; }
+h2 { font:800 13px/1.2 var(--display); letter-spacing:.08em; text-transform:uppercase; color:var(--blue); margin:34px 0 0; padding-top:14px; border-top:2px solid var(--blue); }
+ol { list-style:none; margin:0; padding:0; }
+li { display:grid; grid-template-columns:58px 1fr; gap:0 12px; padding:16px 0; border-bottom:1px solid var(--ink-14); }
+.cas { font:800 15px/1.5 var(--display); color:var(--blue); }
+.typ { font:600 11px/1.3 var(--display); letter-spacing:.1em; text-transform:uppercase; color:var(--ink-55); margin:0 0 2px; }
+.nadpis { font:800 18px/1.25 var(--display); margin:0 0 4px; }
+.text { margin:0; }
+blockquote { margin:10px 0 0; padding:2px 0 2px 14px; border-left:3px solid var(--blue); font-size:18px; line-height:1.45; }
+blockquote footer { margin-top:6px; font-size:14px; color:var(--ink-72); }
+.vysledek { margin:8px 0 0; padding:8px 10px; background:var(--blue-08); font-weight:600; font-size:15.5px; }
+.pata { margin-top:34px; font-size:14px; color:var(--ink-72); }
+.pata p { margin:0 0 8px; }
+#chyba { color:var(--ink-55); font-size:13px; }
+/* Anketa: nemodální karta vpravo dole, objeví se po dvou minutách čtení. */
+#anketa { position:fixed; right:16px; bottom:16px; z-index:10; width:min(380px, calc(100vw - 32px)); background:#fff; border:2px solid var(--blue); padding:16px 16px 18px; box-shadow:0 10px 30px rgba(50,50,50,.2); }
+#anketa .eyebrow { margin:0 28px 6px 0; color:var(--blue); }
+#anketaOtazka { margin:0 0 14px; font:800 20px/1.25 var(--display); text-wrap:balance; }
+#anketaTlacitka { display:flex; gap:10px; }
+#anketaTlacitka button { flex:1; font:600 17px/1 var(--body); padding:13px 10px; border:2px solid var(--blue); background:#fff; color:var(--blue); cursor:pointer; }
+#anketaTlacitka button.ano { background:var(--blue); color:#fff; }
+#anketaTlacitka button:focus-visible, #anketaZavrit:focus-visible, #zvuk:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+#anketaZavrit { position:absolute; top:6px; right:6px; width:36px; height:36px; border:0; background:none; font:400 26px/1 var(--body); color:var(--ink-72); cursor:pointer; }
+#vysledky { margin-top:20px; padding:12px 14px; background:var(--blue-08); font-size:15px; }
+#vysledky p { margin:0 0 4px; }
+@media (prefers-reduced-motion: no-preference) { #anketa { animation:vyjed .35s ease-out; } @keyframes vyjed { from { transform:translateY(16px); opacity:0; } } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Průběžný záznam · Třinec · úterý 15. 12. 2026</p>
+  <h1>Prosincové zastupitelstvo</h1>
+  <p class="sub">Stručně a srozumitelně, co se právě děje na druhém zasedání nového zastupitelstva. Píšeme přímo ze sálu.</p>
+  <div class="stav">
+    <span class="zive" id="stitek">ŽIVĚ</span>
+    <span id="aktual">načítám záznam…</span>
+    <button id="zvuk" type="button" aria-pressed="false" onclick="prepniZvuk()">Zapnout gong</button>
+    <span id="pocet" hidden></span>
+    <span id="chyba" hidden>Nedaří se načíst nová data, zkouším to znovu.</span>
+  </div>
+
+  <section id="ted" hidden>
+    <p class="eyebrow">Právě teď</p>
+    <p id="tedText"></p>
+  </section>
+
+  <h2>Záznam od nejnovějšího</h2>
+  <ol id="zaznam"></ol>
+
+  <div class="pata">
+    <p>Neoficiální záznam hnutí Osobnosti pro Třinec. Vzniká z živého poslechu v sále a píše se průběžně, takže může obsahovat nepřesnosti a má pár minut zpoždění. Počty hlasů uvádíme tak, jak zazněly v sále.</p>
+    <p>Závazný je zápis a usnesení, které zveřejňuje statutární město Třinec na <a href="https://www.trinecko.cz/">trinecko.cz</a>.</p>
+    <p>Počítadlo čtenářů a anketa jsou anonymní. Ukládá se jen počet návštěv a počet odpovědí, žádné osobní údaje.</p>
+    <div id="vysledky" hidden></div>
+  </div>
+</div>
+
+<aside id="anketa" role="dialog" aria-labelledby="anketaOtazka" hidden>
+  <button id="anketaZavrit" type="button" aria-label="Zavřít anketu">×</button>
+  <p class="eyebrow">Krátká anketa</p>
+  <p id="anketaOtazka"></p>
+  <div id="anketaTlacitka">
+    <button type="button" class="ano" data-o="ano">Ano</button>
+    <button type="button" data-o="ne">Ne</button>
+  </div>
+</aside>
+<script>
+// Každých 45 s stáhne datový soubor (dotaz ?t= obchází mezipaměť hostingu) a překreslí záznam. Texty se vkládají jen jako text, ne jako HTML.
+const TYPY = { bod: 'Bod programu', hlasovani: 'Hlasování', citace: 'Citace', info: 'Průběh' };
+let posledni = '';
+// Gong při nové aktualizaci: syntéza přes Web Audio (bez souboru). Prohlížeč pustí zvuk až po klepnutí, proto je výchozí stav vypnuto.
+let zvukCtx = null, zvukOn = false;
+function gong() {
+  if (!zvukOn || !zvukCtx) return;
+  const t = zvukCtx.currentTime;
+  [[196, .5, 3.4], [392.6, .28, 2.8], [523.9, .2, 2.3], [787, .12, 1.7], [1046, .06, 1.2]].forEach(([f, g, d]) => {
+    const o = zvukCtx.createOscillator(), a = zvukCtx.createGain();
+    o.type = 'sine'; o.frequency.value = f;
+    a.gain.setValueAtTime(0.0001, t); a.gain.exponentialRampToValueAtTime(g, t + 0.012); a.gain.exponentialRampToValueAtTime(0.0001, t + d);
+    o.connect(a).connect(zvukCtx.destination); o.start(t); o.stop(t + d + 0.05);
+  });
+}
+function prepniZvuk() {
+  zvukOn = !zvukOn;
+  if (zvukOn) { zvukCtx = zvukCtx || new (window.AudioContext || window.webkitAudioContext)(); zvukCtx.resume(); gong(); }
+  document.getElementById('zvuk').textContent = zvukOn ? 'Gong zapnutý' : 'Zapnout gong';
+  document.getElementById('zvuk').setAttribute('aria-pressed', zvukOn);
+}
+
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function vykresli(d) {
+  document.getElementById('aktual').textContent = 'aktualizováno v ' + d.aktualizovano;
+  const st = document.getElementById('stitek');
+  if (d.stav === 'skoncilo') { st.textContent = 'SKONČILO'; st.classList.add('konec'); } else { st.textContent = 'ŽIVĚ'; st.classList.remove('konec'); }
+  const ted = document.getElementById('ted');
+  ted.hidden = !d.ted; document.getElementById('tedText').textContent = d.ted || '';
+  const ol = document.getElementById('zaznam'); ol.replaceChildren();
+  [...d.zaznam].reverse().forEach(z => {
+    const li = el('li'); li.append(el('div', 'cas', z.cas));
+    const b = el('div');
+    b.append(el('p', 'typ', TYPY[z.typ] || 'Průběh'));
+    if (z.nadpis) b.append(el('p', 'nadpis', z.nadpis));
+    if (z.text) b.append(el('p', 'text', z.text));
+    if (z.vysledek) b.append(el('p', 'vysledek', z.vysledek));
+    (z.citace || []).forEach(c => {
+      const q = el('blockquote', null, '„' + c.text + '“');
+      q.append(el('footer', null, c.kdo + (c.strana ? ' (' + c.strana + ')' : '')));
+      b.append(q);
+    });
+    li.append(b); ol.append(li);
+  });
+}
+async function nacti() {
+  const ch = document.getElementById('chyba');
+  try {
+    const r = await fetch('zastupitelstvo-2026-12-15.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    const t = await r.text();
+    if (t !== posledni) { const prvni = posledni === ''; posledni = t; vykresli(JSON.parse(t)); if (!prvni) gong(); }
+    ch.hidden = true;
+  } catch (e) { ch.hidden = false; }
+}
+nacti(); setInterval(nacti, 45000);
+
+// Počítadlo čtenářů a anketa. Počty drží veřejná počítací služba Abacus (jen čísla pod klíčem, žádné cookies ani osobní údaje).
+// Prohlížeč se započítá jednou (příznak v localStorage). S ?test v adrese se píše do zkušebních klíčů a příznaky se ignorují.
+const TEST = new URLSearchParams(location.search).has('test');
+const POC = 'https://abacus.jasoncameron.dev', POC_NS = 'osobnostiprotrinec', POC_KL = TEST ? 'test-zm-2026-12-15-' : 'zm-2026-12-15-';
+async function citac(akce, klic) {
+  const r = await fetch(POC + '/' + akce + '/' + POC_NS + '/' + POC_KL + klic, { cache: 'no-store' });
+  if (!r.ok) throw new Error(r.status);
+  return (await r.json()).value;
+}
+function pamet(k, v) {
+  if (TEST) return null;
+  try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {}
+  return null;
+}
+(async () => {
+  try {
+    const uz = pamet('zm1215-navsteva');
+    const n = await citac(uz ? 'get' : 'hit', 'navstevy');
+    if (!uz) pamet('zm1215-navsteva', '1');
+    const p = document.getElementById('pocet');
+    p.textContent = 'Počet čtenářů: ' + n.toLocaleString('cs-CZ'); p.hidden = false;
+  } catch (e) { /* služba nedostupná: počítadlo se prostě neukáže */ }
+})();
+
+const OTAZKY = [
+  { klic: 'libilo', text: 'Líbil se vám tento obsah?' },
+  { klic: 'live', text: 'Chcete sledovat příští zastupitelstvo živě?' },
+];
+let otazkaI = 0;
+function ukazOtazku() {
+  document.getElementById('anketaOtazka').textContent = OTAZKY[otazkaI].text;
+}
+function zavriAnketu() { document.getElementById('anketa').hidden = true; pamet('zm1215-anketa', '1'); }
+function ukazAnketu() {
+  if (pamet('zm1215-anketa')) return;
+  if (document.hidden) { document.addEventListener('visibilitychange', ukazAnketu, { once: true }); return; }
+  otazkaI = 0; ukazOtazku();
+  document.getElementById('anketa').hidden = false;
+}
+document.getElementById('anketaZavrit').addEventListener('click', zavriAnketu);
+document.getElementById('anketaTlacitka').addEventListener('click', e => {
+  const o = e.target.closest('button')?.dataset.o; if (!o) return;
+  citac('hit', OTAZKY[otazkaI].klic + '-' + o).catch(() => {});
+  pamet('zm1215-anketa', '1');          // po první odpovědi už se anketa znovu nenabídne
+  otazkaI += 1;
+  if (otazkaI < OTAZKY.length) { ukazOtazku(); return; }
+  document.getElementById('anketaOtazka').textContent = 'Děkujeme za odpověď.';
+  document.getElementById('anketaTlacitka').hidden = true;
+  setTimeout(() => { document.getElementById('anketa').hidden = true; }, 2500);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !document.getElementById('anketa').hidden) zavriAnketu(); });
+setTimeout(ukazAnketu, 120000);   // dvě minuty po otevření stránky
+
+// Přehled odpovědí pro autory: přidejte do adresy ?vysledky
+if (new URLSearchParams(location.search).has('vysledky')) (async () => {
+  const box = document.getElementById('vysledky'); box.hidden = false;
+  const cti = async k => { try { return await citac('get', k); } catch (e) { return 0; } };
+  const [n, la, ln, za, zn] = await Promise.all(['navstevy', 'libilo-ano', 'libilo-ne', 'live-ano', 'live-ne'].map(cti));
+  [['Čtenářů', n], ['Líbil se obsah: ano', la], ['Líbil se obsah: ne', ln], ['Sledovat příště živě: ano', za], ['Sledovat příště živě: ne', zn]]
+    .forEach(([t, v]) => box.append(el('p', null, t + ': ' + v)));
+})();
+</script>
+</body>
+</html>
