@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:22",
+ "aktualizovano": "16:23",
  "stav": "zive",
- "ted": "Zastupitelé projednávají jednací řád výborů.",
+ "ted": "Určuje se, kdo bude za zastupitele dohlížet na změnu územního plánu.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -837,6 +837,19 @@
      "strana": "Osobnosti pro Třinec"
     }
    ]
+  },
+  {
+   "cas": "16:22",
+   "typ": "hlasovani",
+   "nadpis": "Jednací řád výborů schválen",
+   "text": "Milan Klepacz, Nezávislí (SPD, PRO), řekl, že má k jednacímu řádu víc připomínek. Protinávrh nepodal, k úpravám se chce s ostatními vrátit do března.",
+   "vysledek": "Nikdo nebyl proti. Přesný počet hlasů doplníme."
+  },
+  {
+   "cas": "16:22",
+   "typ": "bod",
+   "nadpis": "Změna č. 9 územního plánu",
+   "text": "Po volbách je potřeba znovu určit zastupitele, který bude při přípravě změny územního plánu spolupracovat s úřadem. Navržena je náměstkyně Ingrid Staszková (Volte Třinec)."
   }
  ]
 }
