@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:23",
+ "aktualizovano": "16:25",
  "stav": "zive",
- "ted": "Určuje se, kdo bude za zastupitele dohlížet na změnu územního plánu.",
+ "ted": "Schvalují se termíny zastupitelstev na rok 2027.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -850,6 +850,19 @@
    "typ": "bod",
    "nadpis": "Změna č. 9 územního plánu",
    "text": "Po volbách je potřeba znovu určit zastupitele, který bude při přípravě změny územního plánu spolupracovat s úřadem. Navržena je náměstkyně Ingrid Staszková (Volte Třinec)."
+  },
+  {
+   "cas": "16:23",
+   "typ": "hlasovani",
+   "nadpis": "Územní plán: zastupitelkou je Ingrid Staszková",
+   "text": "Zastupitelstvo určilo Ingrid Staszkovou (Volte Třinec) pro spolupráci na změně č. 9 územního plánu.",
+   "vysledek": "24 pro, 0 proti, 0 se zdrželo. Pro byly všechny strany."
+  },
+  {
+   "cas": "16:23",
+   "typ": "bod",
+   "nadpis": "Termíny zastupitelstev 2027",
+   "text": "Na příští rok jsou navržená čtyři řádná zasedání. Když to bude potřeba, může se zastupitelstvo sejít i mimo ně."
   }
  ]
 }
