@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:19",
+ "aktualizovano": "12:20",
  "stav": "zive",
- "ted": "Rozprava o novém jednacím řádu zastupitelstva.",
+ "ted": "Rozprava o jednacím řádu: řeší se začátek zasedání ve 12 hodin a pevný čas pro občany.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -52,6 +52,12 @@
    "typ": "info",
    "nadpis": "Pracovní skupina k jednacímu řádu",
    "text": "Jan Mazoch (ANO) se ptal, jestli skupina bude řešit i pevný čas pro vystoupení občanů a prodloužení lhůty ze sedmi na deset dnů. Podle odpovědi vedení to bude na dohodě skupiny. Představa je, že v ní bude mít zástupce každá strana v zastupitelstvu."
+  },
+  {
+   "cas": "12:18",
+   "typ": "info",
+   "nadpis": "Začátek ve 12:00 a pevná hodina pro občany",
+   "text": "V rozpravě zazněla výhrada, proč se zasedání posouvají z 13. na 12. hodinu, když začátek ve 13 hodin mnohým vyhovoval víc. Padl i dotaz, proč v řádu rovnou není pevný čas pro občany, například od 15 do 16 hodin, a proč kvůli tomu má vznikat pracovní skupina."
   }
  ]
 }
