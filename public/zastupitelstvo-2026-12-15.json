@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:46",
+ "aktualizovano": "13:48",
  "stav": "zive",
- "ted": "Rozprava o rozpočtu na rok 2027 a o návrhu na rozpočtové provizorium.",
+ "ted": "Rozprava o rozpočtu na rok 2027, odpovídá se na dotazy k akcím města.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -335,6 +335,12 @@
    "typ": "info",
    "nadpis": "Proč provizorium",
    "text": "Podle Milana Klepacze vznikl rozpočet v časové tísni a ještě za minulého vedení. Vadí mu, že si město bere úvěr, a přitom chce na začátku roku poslat najednou přes 30 milionů korun na individuální dotace. Navrhuje vyplácet je po měsících. Provizorium by podle něj pozastavilo jen investice, školy i další organizace by peníze dostaly."
+  },
+  {
+   "cas": "13:47",
+   "typ": "info",
+   "nadpis": "O 4 miliony méně na akce města",
+   "text": "Zastupitel Klimek (ANO) se ptal, které akce se budou škrtat, když mají v rozpočtu o 4 miliony korun méně. Podle vedení města jde hlavně o jednorázové události z letošního roku, například oslavy 95 let města."
   }
  ]
 }
