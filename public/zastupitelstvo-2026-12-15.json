@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:02",
+ "aktualizovano": "13:03",
  "stav": "zive",
- "ted": "Zazněla výzva, aby se debata o hokeji přesunula k bodu, který je k ní určený.",
+ "ted": "Jan Mazoch mluví o podpoře sportu dětí a mládeže.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -218,6 +218,12 @@
      "strana": "Osobnosti pro Třinec"
     }
    ]
+  },
+  {
+   "cas": "13:00",
+   "typ": "info",
+   "nadpis": "Podpora trenérům a mládeži",
+   "text": "Jan Mazoch (ANO) ocenil vznik kategorie U16 i práci trenérů s dětmi a řekl, že podporu sportu u něj mají kluby vždycky. Rád by s klubem probral náklady. Otázka na počet hráčů z Třince podle něj nemířila proti dotaci, město má jen mít přehled."
   }
  ]
 }
