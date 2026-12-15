@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:38",
+ "aktualizovano": "12:41",
  "stav": "zive",
- "ted": "Adam Kurzok se ptá na důvody výpovědi smlouvy na Javorový. Odpovídá náměstkyně Ingrid Staszková.",
+ "ted": "Rozprava o budoucnosti Javorového a výpovědi nájemní smlouvy pokračuje.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -139,6 +139,18 @@
      "strana": "Osobnosti pro Třinec"
     }
    ]
+  },
+  {
+   "cas": "12:38",
+   "typ": "info",
+   "nadpis": "Odpověď: smlouva z roku 2011 už nevyhovuje",
+   "text": "Náměstkyně Ingrid Staszková (Volte Třinec) odpověděla, že město chce Javorový dál rozvíjet a areál se zavírat nebude. Smlouva z roku 2011 podle ní neodpovídá dnešním požadavkům a výpověď je cesta, jak vztahy nastavit znovu v souladu se zákonem o obcích. Výpovědní doba trvá rok a začne běžet 1. července příštího roku."
+  },
+  {
+   "cas": "12:39",
+   "typ": "info",
+   "nadpis": "Turek: proč se vize nerealizovala dřív",
+   "text": "Radim Turek, Nezávislí (SPD, PRO), chtěl vizi Javorového znovu vidět. Ptal se Adama Kurzoka, proč ji Osobnosti nerealizovaly, dokud byly ve vedení města."
   }
  ]
 }
