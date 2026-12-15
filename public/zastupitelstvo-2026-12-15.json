@@ -1,7 +1,7 @@
 {
- "aktualizovano": "13:20",
+ "aktualizovano": "13:23",
  "stav": "zive",
- "ted": "Zastupitelé projednávají mezitímní účetní závěrku města k 30. září.",
+ "ted": "Zastupitelé hlasují o tom, zda rada může do konce roku sama měnit rozpočet.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -297,7 +297,13 @@
    "cas": "13:19",
    "typ": "bod",
    "nadpis": "Mezitímní účetní závěrka",
-   "text": "Náměstkyně Ingrid Staszková (Volte Třinec) předkládá účetní závěrku města sestavenou k 30. září 2026. Ukládá to vyhláška."
+   "text": "Náměstkyně Ingrid Staszková (Volte Třinec) předkládá účetní závěrku města sestavenou k 30. září 2026. Ukládá to vyhláška. Závěrka se neschvaluje, zastupitelé ji jen berou na vědomí."
+  },
+  {
+   "cas": "13:21",
+   "typ": "bod",
+   "nadpis": "Změny rozpočtu do konce roku",
+   "text": "Náměstkyně Ingrid Staszková (Volte Třinec) požádala zastupitele, aby radu pověřili změnami rozpočtu do konce roku 2026. V posledních dvou týdnech můžou ještě přijít dotace nebo jiné věci k řešení a kvůli nim by se jinak muselo svolávat další zastupitelstvo."
   }
  ]
 }
