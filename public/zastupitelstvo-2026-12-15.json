@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:13",
+ "aktualizovano": "16:16",
  "stav": "zive",
- "ted": "Padl protinávrh na změnu ve finančním výboru, rozprava pokračuje.",
+ "ted": "Hlasuje se o složení výborů v původním návrhu.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -791,6 +791,13 @@
      "strana": "Osobnosti pro Třinec"
     }
    ]
+  },
+  {
+   "cas": "16:14",
+   "typ": "hlasovani",
+   "nadpis": "Lucie Fremrová zůstává v návrhu",
+   "text": "Zastupitelstvo nepřijalo protinávrh Dominika Klimka nahradit Lucii Fremrovou ve finančním výboru Magdalenou Raszkovou.",
+   "vysledek": "8 pro, 13 proti, 3 se zdrželi."
   }
  ]
 }
