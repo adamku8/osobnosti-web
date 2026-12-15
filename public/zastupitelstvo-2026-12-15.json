@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:28",
+ "aktualizovano": "14:31",
  "stav": "zive",
- "ted": "Zástupce městské organizace STARS vysvětluje, na co jdou její peníze.",
+ "ted": "Řeší se, jestli by se dotace mohly vyplácet po měsících místo celé částky v lednu.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -461,6 +461,12 @@
    "typ": "info",
    "nadpis": "Peníze pro STARS",
    "text": "Z řad zastupitelů zazněl dotaz, na co jde zhruba 40 milionů korun od města pro organizaci STARS a jestli by se nemohly vyplácet průběžně, ne celé v lednu. Podle úřadu jde velká část na mzdy, zbytek na opravy a údržbu. Celkový rozpočet organizace je podle jejího zástupce zhruba 78 milionů."
+  },
+  {
+   "cas": "14:28",
+   "typ": "info",
+   "nadpis": "Na co jdou peníze STARS",
+   "text": "Organizace žádá na provoz 40,8 milionu korun, o 1,4 milionu víc než letos. Nejvíc stojí platy, zhruba 38 milionů, energie pak asi 10 milionů. Na sportovní hale, krytém bazénu se saunou, letním koupališti a minigolfu si vydělává, z dětských hřišť, pískovišť a lesoparku příjem nemá. Když se nepočítají odpisy, platí město zhruba polovinu provozu."
   }
  ]
 }
