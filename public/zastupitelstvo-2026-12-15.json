@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:02",
+ "aktualizovano": "16:04",
  "stav": "zive",
- "ted": "Zastupitelé doplňují členy výborů.",
+ "ted": "Rozprava o tom, jak se vybírali členové výborů.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -747,6 +747,12 @@
    "typ": "bod",
    "nadpis": "Doplnění členů výborů",
    "text": "Návrhy na členy výborů podle primátora Plucnara vznikly po jednání napříč stranami. Dominik Klimek (ANO) se ptal, proč mají finanční a kontrolní výbor méně členů než dřív, když je zákon městu přímo ukládá. Podle primátora jde o efektivnější práci. Výbor pro strategický rozvoj má devět členů stejně jako v minulém období."
+  },
+  {
+   "cas": "16:01",
+   "typ": "info",
+   "nadpis": "Klimek: návrhy ostatních stran jsem neviděl",
+   "text": "Dominik Klimek (ANO) připomněl, že strategický výbor už svůj hlavní cíl z minulého období splnil, i díky předsedovi Adamu Kurzokovi (Osobnosti pro Třinec) má město hotový strategický plán. Jako předseda finančního výboru si Klimek podle slibu měl vybírat z kandidátů všech stran, dostal ale až hotový seznam. Náměstkyně Ewa Troszok (Volte Třinec) odpověděla, že se o kandidátech jednalo na schůzce se zástupci stran, a počítala s tím, že mu informaci předají."
   }
  ]
 }
