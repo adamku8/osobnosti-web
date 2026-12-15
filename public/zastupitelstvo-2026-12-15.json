@@ -1,5 +1,5 @@
 {
- "aktualizovano": "15:21",
+ "aktualizovano": "15:24",
  "stav": "zive",
  "ted": "Rozprava o dotaci pro hokejovou mládež se blíží k hlasování.",
  "zaznam": [
@@ -607,6 +607,12 @@
    "typ": "info",
    "nadpis": "Klub: peníze jdou na malé děti",
    "text": "Na dotaz z řad zastupitelů, jestli by část dotace nemohla jít přímo na děti do 11 let, zástupce klubu řekl, že tam už míří. Jen provoz malé haly, kde trénují hlavně ony, stojí 16,3 milionu korun ročně, tedy víc než celá dotace. Klub má podle něj 261 dětí v mládeži, nejvíc v republice. Město a klub také společně vozí na led školy a školky."
+  },
+  {
+   "cas": "15:21",
+   "typ": "info",
+   "nadpis": "Dosáhnou na hokej všechny děti?",
+   "text": "Z řad zastupitelů zaznělo, že hokej je finančně náročný a řada dětí na něj nedosáhne. Zástupce klubu odpověděl, že dětem, jejichž rodiny na to nemají, klub pomáhá najít sponzora. Milan Klepacz, Nezávislí (SPD, PRO), spočítal, že město přispívá zhruba 40 tisíc korun na jedno dítě v klubu, přitom v Třinci žije kolem 7 500 dětí."
   }
  ]
 }
