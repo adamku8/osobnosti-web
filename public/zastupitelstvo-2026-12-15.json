@@ -1,7 +1,7 @@
 {
  "aktualizovano": "12:22",
  "stav": "zive",
- "ted": "Rozprava o jednacím řádu: řeší se začátek zasedání ve 12 hodin a pevný čas pro občany.",
+ "ted": "Rozprava o jednacím řádu pokračuje, mluví se o termínu úprav a počtu zasedání.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -64,6 +64,12 @@
    "typ": "info",
    "nadpis": "Materiály pět dní předem",
    "text": "Zazněla i výtka, že zastupitelé dál dostávají materiály jen pět dní před zasedáním. Padl návrh lhůtu prodloužit, třeba na osm dní."
+  },
+  {
+   "cas": "12:21",
+   "typ": "info",
+   "nadpis": "Kdy budou úpravy a kolik bude zasedání",
+   "text": "Z řad zastupitelů zazněla žádost o jasný termín, do kdy pracovní skupina úpravy předloží, a o častější zasedání. Vedení města odpovědělo, že zatím plánuje obvyklá čtyři zasedání ročně a uvažuje o svolání dalších."
   }
  ]
 }
