@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:44",
+ "aktualizovano": "14:55",
  "stav": "zive",
- "ted": "Krátká přestávka do 14:50, potom se hlasuje o dvou protinávrzích k rozpočtu.",
+ "ted": "Na řadě je protinávrh Milana Klepacze na rozpočtové provizorium.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -489,33 +489,34 @@
   {
    "cas": "14:37",
    "typ": "citace",
-   "nadpis": "Adam Kurzok: hokej dělá Třinci jméno",
-   "text": "Adam Kurzok ocenil, že koalice pokračuje v nastaveném kurzu. Právě u hokeje se ale podle něj schválený návrh nejvíc liší od toho původního. Reklama, kterou hokej městu dělá, je podle něj nevyčíslitelná.",
+   "nadpis": "Celý přednes Adama Kurzoka k hokejové mládeži",
+   "text": "Přepis vystoupení ze sálu, bez přeřeků.",
    "citace": [
     {
-     "text": "Když kdokoliv v republice řekne Třinec, tak si lidi vybaví hokej.",
+     "text": "Já bych se podruhé rád vrátil k hokeji, který už byl trošku probíraný v jiném bodě. Oceňuji to, co opozice haní, že pokračujete v nějakém způsobu nastaveném kurzu. Nicméně právě u hokeje je největší rozdíl v tom, jak byl rozpočet sestaven a jak byl nakonec schválen.\n\nPodle mě, a nejenom podle mě, když kdokoliv v republice řekne Třinec, tak si lidi vybaví hokej. A s ním právě hodnoty, které dnes k Ocelářům patří: soudržnost, odvaha, touha po vítězství. A nejenom v Čechách, ale možná i v Polsku a na Slovensku si to spojí právě s Třinečany. Díky hokeji Třinec získává opravdu velké PR a cena takové reklamy je pro město nevyčíslitelná.\n\nPředpokládám, že někdo za ten klub přišel v průběhu roku diskutovat s městem, s vedením, jednal, řekl, kolik potřebuje a proč, doložil to čísly. A tak, jak dneska s tím rozpočtem nakládáme, to asi i dokazuje, jak město jako celek, kdokoliv tam vládne, je solidní a dlouhodobý partner.\n\nOceňuji, že tam určité navýšení zůstalo. Ale když se podíváme poměrně: ve fotbalu jsme přidali 21 % v tomhle rozpočtu, u TJ TŽ schvalujeme 22 %, což obrovsky kvituji, ale hokejová mládež tím navýšením získává jenom 11,5 %. A přitom jí přibyla celá věková kategorie U16, to už jsme tady všechno probírali.\n\nRád bych taky vypíchl, že v případě hokeje mluvíme právě jenom o mládeži. Z těch peněz se neplatí áčko, mzdy ani investice. Jde tam o led, výstroj a dopravu dětí a mládeže. Takovéhle přísné podmínky třeba nemáme u jiných sportovních dotací, kde třeba u fotbalu umožňujeme dotace na mzdy.\n\nA v neposlední řadě ještě jedno srovnání. Třinec má výhodu v tom, že v řadě hokejových měst patří zimní stadion městu a město platí i celý jeho provoz. My jako město to břemeno neneseme.\n\nA proto bych já jako zastupitel rád navrhl, abychom se jako všichni zastupitelé, i díky argumentům a účasti pana výkonného ředitele dneska, nad tím zamysleli a udělali vstřícný krok. Navrhli bychom ne 14,5 milionu, ale 15 milionů, které bychom rádi převedli z nespecifikované rezervy. Schodek města se tím nemění. Navyšujeme tedy tu celkovou dotaci o 15 % místo 11 %.",
      "kdo": "Adam Kurzok",
      "strana": "Osobnosti pro Třinec"
     }
    ]
   },
   {
-   "cas": "14:38",
-   "typ": "info",
-   "nadpis": "Hokej dostal méně než fotbal",
-   "text": "Adam Kurzok porovnal letošní nárůsty: fotbal si podle něj polepší o 21 %, hokejová mládež jen o 11,5 %, i když jí přibyla celá nová věková kategorie. Peníze na hokej navíc jdou jen na mládež, na led, výstroj a dopravu. V řadě jiných měst zimní stadion patří městu a to platí i celý jeho provoz. Třinec tyto náklady nenese."
-  },
-  {
    "cas": "14:40",
    "typ": "bod",
    "nadpis": "Protinávrh: 15 milionů pro hokejovou mládež",
-   "text": "Adam Kurzok (Osobnosti pro Třinec) podal protinávrh k rozpočtu: zvýšit dotaci pro mládež HC Oceláři Třinec ze 14,5 na 15 milionů korun. Půl milionu by se vzalo z nespecifikované rezervy, takže celkové výdaje ani schodek města se nezmění. O návrhu se bude hlasovat."
+   "text": "Adam Kurzok (Osobnosti pro Třinec) podal protinávrh k rozpočtu: zvýšit dotaci pro mládež HC Oceláři Třinec ze 14,5 na 15 milionů korun. Půl milionu by se vzalo z nespecifikované rezervy, takže celkové výdaje ani schodek města se nezmění."
   },
   {
    "cas": "14:41",
    "typ": "info",
    "nadpis": "Dva protinávrhy a přestávka před hlasováním",
    "text": "Hlasovat se bude o protinávrhu Adama Kurzoka na 15 milionů korun pro hokejovou mládež a o protinávrhu Milana Klepacze na rozpočtové provizorium. Úřad upozornil, že k provizoriu chybějí pravidla, kterými by se město řídilo. Na žádost z řad zastupitelů je před hlasováním krátká přestávka."
+  },
+  {
+   "cas": "14:53",
+   "typ": "hlasovani",
+   "nadpis": "Půl milionu navíc pro hokejovou mládež neprošlo",
+   "text": "Zastupitelstvo nepřijalo protinávrh Adama Kurzoka zvýšit dotaci pro mládež HC Oceláři Třinec na 15 milionů korun.",
+   "vysledek": "4 pro, 9 proti, 3 se zdrželi, ostatní nehlasovali."
   }
  ]
 }
