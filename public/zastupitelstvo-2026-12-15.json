@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:09",
+ "aktualizovano": "15:12",
  "stav": "zive",
- "ted": "Rozprava o společnosti TRISIA: peníze na kulturu a výběr vedení.",
+ "ted": "Na řadě je dotace pro mládež HC Oceláři Třinec.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -576,6 +576,19 @@
    "typ": "info",
    "nadpis": "Kdo vybírá vedení TRISIA",
    "text": "Milan Klepacz chtěl, aby se vedoucí místa v TRISIA, kde má město podíl 34 %, obsazovala ve veřejném výběrovém řízení. Žádal také víc informací o hospodaření společnosti. Zastupitel Wania (KDU-ČSL), který je v jejím představenstvu, odpověděl, že ředitele vybírají Třinecké železárny jako většinový vlastník. Výběrové řízení podle něj proběhlo, pohovoru se zúčastnili tři lidé. Město podle něj výběr jako menšinový vlastník moc neovlivní a odborníci se na taková místa hledají těžko. Vyplácení peněz po měsících slíbil prověřit."
+  },
+  {
+   "cas": "15:10",
+   "typ": "hlasovani",
+   "nadpis": "Peníze pro TRISIA schváleny",
+   "text": "Zastupitelstvo schválilo peníze pro společnost TRISIA na kulturu a opravy budovy v roce 2027.",
+   "vysledek": "19 pro, 1 proti, 4 se zdrželi."
+  },
+  {
+   "cas": "15:11",
+   "typ": "bod",
+   "nadpis": "Dotace pro hokejovou mládež",
+   "text": "Zastupitelé projednávají dotaci 14,5 milionu korun pro mládež HC Oceláři Třinec na rok 2027."
   }
  ]
 }
