@@ -1,5 +1,5 @@
 {
- "aktualizovano": "14:06",
+ "aktualizovano": "14:09",
  "stav": "zive",
  "ted": "Vedení města a úřad odpovídají na dotazy k položkám rozpočtu.",
  "zaznam": [
@@ -401,6 +401,12 @@
    "typ": "info",
    "nadpis": "Výpočetní technika: obnova serverů",
    "text": "Vyšší výdaje na výpočetní techniku vysvětlila náměstkyně Ewa Troszok (Volte Třinec) tím, že město musí obnovit serverovou síť a lépe ji zabezpečit."
+  },
+  {
+   "cas": "14:06",
+   "typ": "info",
+   "nadpis": "Televizní zpravodajství zatím zůstává",
+   "text": "Vedení města o změně televizního zpravodajství uvažuje a chce o ní jednat. Hned ho ale rušit nechce, aby lidé nepřišli o vysílání, které začíná po Novém roce."
   }
  ]
 }
