@@ -1,7 +1,7 @@
 {
- "aktualizovano": "15:34",
+ "aktualizovano": "15:37",
  "stav": "zive",
- "ted": "Na řadě je příspěvek na atletický mítink Beskydská laťka.",
+ "ted": "Na řadě je žádost třinecké nemocnice o peníze na sociální lůžka.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -651,7 +651,20 @@
    "cas": "15:33",
    "typ": "bod",
    "nadpis": "Beskydská laťka",
-   "text": "Zastupitelé projednávají příspěvek pro TJ Třinecké železárny na tradiční mezinárodní výškařský mítink Beskydská laťka."
+   "text": "Zastupitelé projednávají 200 tisíc korun pro TJ Třinecké železárny na tradiční mezinárodní výškařský mítink Beskydská laťka. Milan Klepacz, Nezávislí (SPD, PRO), upozornil, že ve smlouvě není napsané, na co přesně se mají peníze použít."
+  },
+  {
+   "cas": "15:34",
+   "typ": "hlasovani",
+   "nadpis": "200 tisíc na Beskydskou laťku schváleno",
+   "text": "Zastupitelstvo příspěvek na mítink schválilo.",
+   "vysledek": "24 pro, 0 proti, 0 se zdrželo. Pro byly všechny strany."
+  },
+  {
+   "cas": "15:35",
+   "typ": "bod",
+   "nadpis": "Nemocnice žádá o peníze na sociální lůžka",
+   "text": "Nemocnice v Třinci, kterou zřizuje kraj, žádá město o 400 tisíc korun na provoz sociálních lůžek v roce 2026. Město jí na ně letos už dalo 500 tisíc v březnu a dalších 100 tisíc v září."
   }
  ]
 }
