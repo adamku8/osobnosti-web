@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:20",
+ "aktualizovano": "16:21",
  "stav": "zive",
- "ted": "Adam Kurzok se ptá na jednací řád výborů.",
+ "ted": "Řeší se, jestli budou usnesení výborů dostávat všichni zastupitelé.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -824,6 +824,19 @@
    "typ": "bod",
    "nadpis": "Jednací řád výborů",
    "text": "Zastupitelé projednávají nový jednací řád výborů. Mění se v něm hlavně ochrana osobních údajů a název výboru pro strategický rozvoj a urbanistiku."
+  },
+  {
+   "cas": "16:19",
+   "typ": "citace",
+   "nadpis": "Adam Kurzok: dostanou usnesení výborů všichni?",
+   "text": "Výbory pracují pro celé zastupitelstvo, jejich usnesení se ale podle jednacího řádu předkládají zastupitelstvu nebo radě přes magistrát. Adam Kurzok chtěl vědět, jak to bude v praxi. Podle odpovědi úřadu záleží na tom, jestli to bude napsané v jednacím řádu.",
+   "citace": [
+    {
+     "text": "Budou usnesení těch výborů rozesílána všem zastupitelům, anebo se o tom bude potom rozhodovat?",
+     "kdo": "Adam Kurzok",
+     "strana": "Osobnosti pro Třinec"
+    }
+   ]
   }
  ]
 }
