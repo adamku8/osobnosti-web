@@ -178,25 +178,45 @@ function pamet(k, v) {
   try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {}
   return null;
 }
-// Za každého čtenáře jedna ikonka postavy (nejvýš 200, zbytek jako „+ N“), počet se obnovuje každých 45 s.
+// Za každého čtenáře, který je na stránce právě teď, jedna ikonka postavy (nejvýš 200, zbytek jako „+ N“).
 const MAX_IKON = 200;
-function ukazCtenare(n) {
+// Čtenáři live: každý otevřený prohlížeč se jednou za minutu přihlásí do klíče „live-<minuta>“. Počet live = přihlášení
+// za poslední celou minutu (nebo za běžící, když je vyšší). Celkem = počet různých prohlížečů od začátku (klíč „navstevy“).
+let celkem = null, live = null, minuta = null;
+function ukazCtenare() {
   const p = document.getElementById('pocet'), box = document.getElementById('ctenari');
-  p.textContent = 'Počet čtenářů: ' + n.toLocaleString('cs-CZ'); p.hidden = false;
+  const cislo = n => n.toLocaleString('cs-CZ');
+  if (celkem === null) return;
+  p.textContent = live === null ? 'Čtenářů celkem: ' + cislo(celkem)
+    : 'Čtenáři live: ' + cislo(live) + ' (čtenářů celkem: ' + cislo(Math.max(celkem, live)) + ')';
+  p.hidden = false;
   const ikona = '<svg viewBox="0 0 16 18"><circle cx="8" cy="4.5" r="4"/><path d="M0 18c0-5 3.2-8 8-8s8 3 8 8z"/></svg>';
-  box.innerHTML = ikona.repeat(Math.min(n, MAX_IKON));
-  if (n > MAX_IKON) box.append('+ ' + (n - MAX_IKON).toLocaleString('cs-CZ'));
-  box.hidden = n < 1;
+  box.innerHTML = ikona.repeat(Math.min(live || 0, MAX_IKON));
+  if (live > MAX_IKON) box.append('+ ' + cislo(live - MAX_IKON));
+  box.hidden = !live;
+}
+async function obnovLive() {
+  if (document.getElementById('stitek').textContent.trim() !== 'ŽIVĚ') { live = null; ukazCtenare(); return; }  // po skončení už jen celkem
+  const ted = Math.floor(Date.now() / 60000);
+  try {
+    const prihlasen = minuta === ted || pamet('zm1215-live') === String(ted);
+    const nyni = await citac(prihlasen ? 'get' : 'hit', 'live-' + ted);
+    minuta = ted; if (!prihlasen) pamet('zm1215-live', String(ted));
+    const predtim = await citac('get', 'live-' + (ted - 1)).catch(() => 0);   // klíč nemusí existovat
+    live = Math.max(nyni, predtim, 1);
+    ukazCtenare();
+  } catch (e) { /* služba nedostupná: zůstane poslední známý počet */ }
 }
 (async () => {
   try {
     const uz = pamet('zm1215-navsteva');
-    const n = await citac(uz ? 'get' : 'hit', 'navstevy');
+    celkem = await citac(uz ? 'get' : 'hit', 'navstevy');
     if (!uz) pamet('zm1215-navsteva', '1');
-    ukazCtenare(n);
-    setInterval(() => { if (!document.hidden) citac('get', 'navstevy').then(ukazCtenare).catch(() => {}); }, 45000);
+    ukazCtenare();
+    setInterval(() => { if (!document.hidden) citac('get', 'navstevy').then(n => { celkem = n; ukazCtenare(); }).catch(() => {}); }, 45000);
   } catch (e) { /* služba nedostupná: počítadlo se prostě neukáže */ }
 })();
+obnovLive(); setInterval(obnovLive, 20000);
 
 const OTAZKY = [
   { klic: 'libilo', text: 'Líbil se vám tento obsah?' },
