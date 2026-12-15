@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:13",
+ "aktualizovano": "12:15",
  "stav": "zive",
- "ted": "Program je schválený v původní podobě. Zastupitelé určují ověřovatele zápisu.",
+ "ted": "Primátor Marian Plucnar představuje nový jednací řád zastupitelstva.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -24,9 +24,16 @@
   },
   {
    "cas": "12:12",
-   "typ": "bod",
+   "typ": "hlasovani",
    "nadpis": "Ověřovatelé zápisu",
-   "text": "Navržené ověřovatelky usnesení a zápisu jsou Ewa Troszok a Ingrid Staszková, náhradníci Pavla Golasowská a Robin Lotko."
+   "text": "Ověřovatelkami usnesení a zápisu jsou Ewa Troszok a Ingrid Staszková, náhradníky Pavla Golasowská a Robin Lotko.",
+   "vysledek": "23 pro, 1 nehlasoval."
+  },
+  {
+   "cas": "12:13",
+   "typ": "bod",
+   "nadpis": "Nový jednací řád zastupitelstva",
+   "text": "Primátor Marian Plucnar (Volte Třinec) předkládá nový jednací řád, který má nahradit ten z roku 2022. Upravuje mimo jiné výjimky pro mimořádná zasedání a neodkladné záležitosti."
   }
  ]
 }
