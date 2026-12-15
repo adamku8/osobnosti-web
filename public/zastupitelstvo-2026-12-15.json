@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:39",
+ "aktualizovano": "14:41",
  "stav": "zive",
- "ted": "Adam Kurzok mluví o penězích pro hokejovou mládež.",
+ "ted": "Adam Kurzok navrhl přidat hokejové mládeži půl milionu korun, na 15 milionů.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -498,6 +498,18 @@
      "strana": "Osobnosti pro Třinec"
     }
    ]
+  },
+  {
+   "cas": "14:38",
+   "typ": "info",
+   "nadpis": "Hokej dostal méně než fotbal",
+   "text": "Adam Kurzok porovnal letošní nárůsty: fotbal si podle něj polepší o 21 %, hokejová mládež jen o 11,5 %, i když jí přibyla celá nová věková kategorie. Peníze na hokej navíc jdou jen na mládež, na led, výstroj a dopravu. V řadě jiných měst zimní stadion patří městu a to platí i celý jeho provoz. Třinec tyto náklady nenese."
+  },
+  {
+   "cas": "14:40",
+   "typ": "bod",
+   "nadpis": "Protinávrh: 15 milionů pro hokejovou mládež",
+   "text": "Adam Kurzok (Osobnosti pro Třinec) podal protinávrh k rozpočtu: zvýšit dotaci pro mládež HC Oceláři Třinec ze 14,5 na 15 milionů korun. Půl milionu by se vzalo z nespecifikované rezervy, takže celkové výdaje ani schodek města se nezmění. O návrhu se bude hlasovat."
   }
  ]
 }
