@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:27",
+ "aktualizovano": "12:30",
  "stav": "zive",
- "ted": "Zastupitelé projednávají zprávu o činnosti rady města.",
+ "ted": "Zastupitelé mluví o Javorovém. Rada města vypověděla nájemní smlouvu na tamní turistický areál.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -96,6 +96,18 @@
    "typ": "bod",
    "nadpis": "Zpráva o činnosti rady města",
    "text": "Primátor Marian Plucnar shrnul, že od minulého řádného zasedání se rada sešla pětkrát ještě ve starém volebním období a třikrát v novém."
+  },
+  {
+   "cas": "12:27",
+   "typ": "info",
+   "nadpis": "Výpověď smlouvy na Javorový",
+   "text": "Radim Turek, Nezávislí (SPD, PRO), poděkoval vedení města za odvahu vypovědět smlouvu k Javorovému a ptal se na přesné znění výpovědi. Podle odpovědi jde o klasickou výpověď. Rada o ní rozhodla 7. prosince usnesením č. 2026/62, týká se nájmu turistického areálu Javorový vrch z roku 2011."
+  },
+  {
+   "cas": "12:29",
+   "typ": "info",
+   "nadpis": "Dotaz na práce na Javorovém",
+   "text": "Na Javorový navázal dotazem i Jan Mazoch (ANO). Zajímalo ho, jak vypadá realizace na Javorovém, protože ho zarazilo, co viděl na Facebooku."
   }
  ]
 }
