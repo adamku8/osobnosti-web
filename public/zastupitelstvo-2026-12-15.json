@@ -1,7 +1,7 @@
 {
- "aktualizovano": "16:32",
- "stav": "zive",
- "ted": "Poslední bod: různé.",
+ "aktualizovano": "16:34",
+ "stav": "skoncilo",
+ "ted": "KONEC. Prosincové zastupitelstvo skončilo. Děkujeme, že jste ho sledovali s námi.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -888,6 +888,12 @@
    "typ": "info",
    "nadpis": "Koledování u klavíru před kinem",
    "text": "Kino zve v sobotu 19. prosince na hodinu koledování s písničkářem Matějem Janíkem u venkovního klavíru. Ten má vyhřívanou klaviaturu, takže mu zima nevadí. V kině se hrají i filmy z karlovarského festivalu."
+  },
+  {
+   "cas": "16:34",
+   "typ": "info",
+   "nadpis": "KONEC zasedání",
+   "text": "Primátor Marian Plucnar poděkoval zastupitelům za jednání a za schválení rozpočtu a všem popřál hezké svátky a pevné zdraví v novém roce. Další zasedání bude 9. března 2027."
   }
  ]
 }
