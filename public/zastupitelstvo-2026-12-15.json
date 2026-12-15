@@ -1,7 +1,7 @@
 {
- "aktualizovano": "12:35",
+ "aktualizovano": "12:38",
  "stav": "zive",
- "ted": "Zastupitelé mluví o rekonstruovaném náměstí a jeho využití v zimě.",
+ "ted": "Adam Kurzok se ptá na důvody výpovědi smlouvy na Javorový. Odpovídá náměstkyně Ingrid Staszková.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -120,6 +120,25 @@
    "typ": "info",
    "nadpis": "Náměstí v zimě",
    "text": "Jan Mazoch (ANO) se ptal na zrekonstruované náměstí: proč na něm značky varují před kluzkým povrchem, jak se má využívat v zimě, jestli se povrch bude měnit nebo reklamovat a kolik to město bude stát. Podle odpovědi se na řešení pracuje, den před zasedáním se probíraly technické možnosti."
+  },
+  {
+   "cas": "12:35",
+   "typ": "info",
+   "nadpis": "Výzva ptát se předem",
+   "text": "Z vedení města zazněla výzva, aby se zastupitelé s dotazy obraceli na odbory už před zasedáním a protinávrhy k programu posílali e-mailem. Jednání by tak mohlo být rychlejší a zastupitelstvo by pak mohlo znovu začínat ve 13 hodin."
+  },
+  {
+   "cas": "12:36",
+   "typ": "citace",
+   "nadpis": "Proč přišla výpověď na Javorovém",
+   "text": "Adam Kurzok připomněl, že pracovní skupina už dřív pro zastupitelstvo zpracovala vizi Javorového. Doporučila, aby město nejdřív investovalo do vize celého kopce a teprve potom dělalo další kroky.",
+   "citace": [
+    {
+     "text": "Mohli byste více rozebrat, co stálo právě za tou výpovědí, která byla jedna z prvních věcí, kterou nová vláda udělala?",
+     "kdo": "Adam Kurzok",
+     "strana": "Osobnosti pro Třinec"
+    }
+   ]
   }
  ]
 }
