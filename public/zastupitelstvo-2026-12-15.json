@@ -1,7 +1,7 @@
 {
- "aktualizovano": "14:03",
+ "aktualizovano": "14:06",
  "stav": "zive",
- "ted": "Radim Turek se ptá na jednotlivé položky rozpočtu na rok 2027.",
+ "ted": "Vedení města a úřad odpovídají na dotazy k položkám rozpočtu.",
  "zaznam": [
   {
    "cas": "12:06",
@@ -389,6 +389,18 @@
    "typ": "info",
    "nadpis": "Kolik vynáší cyklověž a parkovací dům",
    "text": "Radim Turek se ptal, kolik město získá z provozu cyklověže, parkomatů a parkovacího objektu Sosna, když na něj dává 370 tisíc korun. Zajímala ho i studie bezpečnosti na silnicích za 100 tisíc, jestli řeší také místa v Oldřichovicích, na která upozorňoval."
+  },
+  {
+   "cas": "14:03",
+   "typ": "info",
+   "nadpis": "Schodiště se opraví, střecha prvního nástupiště ne",
+   "text": "Jde o hlavní schodiště do výpravní budovy. Letošní rekonstrukce autobusového stanoviště se budovy netýkala, proto přijde na řadu teď. Radim Turek se ptal i na zastřešení prvního nástupiště, na které si cestující stěžují, že tam prší. Podle úřadu se tam střecha technicky nevejde, projektant to zkoušel."
+  },
+  {
+   "cas": "14:05",
+   "typ": "info",
+   "nadpis": "Výpočetní technika: obnova serverů",
+   "text": "Vyšší výdaje na výpočetní techniku vysvětlila náměstkyně Ewa Troszok (Volte Třinec) tím, že město musí obnovit serverovou síť a lépe ji zabezpečit."
   }
  ]
 }
